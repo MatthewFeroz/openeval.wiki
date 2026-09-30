@@ -1,0 +1,88 @@
+{
+  "capturedDate": "2026-09-30",
+  "repository": "MatthewFeroz/heval",
+  "sourceRevision": "3567263b3f9d36763d9fcb52f6ee84e2dbd06d38",
+  "captureTool": "T3 Code collaborative preview",
+  "ui": "Unmodified public React components, CSS, fonts, icons, chart renderer",
+  "transport": "Temporary local auth and Convex adapters derived from scripts/evaluation-ui-smoke.ts",
+  "data": "Simulated worker/experiment; synthetic results/harbor/demo-evaluation.json; no live model calls",
+  "images": [
+    {
+      "file": "01-home.png",
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "sha256": "66a91a8997ae3e8eed8634f28b2c19be331f99e29e43b0eec1781474314b7813"
+    },
+    {
+      "file": "02-machines.png",
+      "route": "/machines",
+      "width": 1280,
+      "height": 800,
+      "sha256": "005cd2e85ecc855682af6c33b3b5d83005b4791edc749bbbc91583b4cbb68739"
+    },
+    {
+      "file": "02-setup.png",
+      "route": "/machines?setup=new",
+      "width": 1280,
+      "height": 800,
+      "sha256": "a2f4a44a9848f1d165dfbb2909b2a47ccc657f3152bedca24e20af553b50f346"
+    },
+    {
+      "file": "03-configure.png",
+      "route": "/evaluations",
+      "width": 1280,
+      "height": 800,
+      "sha256": "c99ce556820a6ac7d8309cb821ba4513c02faf69558b37193f270cf2dca81f54"
+    },
+    {
+      "file": "03-models.png",
+      "route": "/evaluations",
+      "width": 1280,
+      "height": 800,
+      "sha256": "27da2e02a8e5b9071a25377015caf9df4cf04e1270d3ddb3be8b5293981d4276"
+    },
+    {
+      "file": "03-summary.png",
+      "route": "/evaluations",
+      "width": 1280,
+      "height": 800,
+      "sha256": "ea528ca6cbb9904058488de35d1a55225b187724f264526d165a124de4011132"
+    },
+    {
+      "file": "04-monitor.png",
+      "route": "/evaluations?experiment=experiment",
+      "width": 1280,
+      "height": 800,
+      "sha256": "2afa8585ed22994deb84af1855672dd8882e42c8aa417e89ec38bb6283fb34db"
+    },
+    {
+      "file": "04-offline.png",
+      "route": "/evaluations?experiment=experiment",
+      "width": 1280,
+      "height": 800,
+      "sha256": "742713c70187450862905e5f75697d19055096db55d96dadeb94043920cbed20"
+    },
+    {
+      "file": "05-report.png",
+      "route": "/reports?id=combined-report",
+      "width": 1280,
+      "height": 800,
+      "sha256": "0122f6f60adc9ad2d35ba3337e25dabe83deb99aa2e79080081b1a9ced592e3f"
+    },
+    {
+      "file": "05-sharing.png",
+      "route": "/reports?id=combined-report",
+      "width": 1280,
+      "height": 800,
+      "sha256": "5f36a62e55c99535b77b53e9a7c3f94822aec25e482cc76ea460ffeabc984cd1"
+    },
+    {
+      "file": "06-studio.png",
+      "route": "/studio?report=combined-report",
+      "width": 1280,
+      "height": 800,
+      "sha256": "6655964ad94e1b9dbfbc377473fea044b948579d98e32db4fab410479f640515"
+    }
+  ]
+}

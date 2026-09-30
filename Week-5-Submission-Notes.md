@@ -4,7 +4,7 @@ Prepared September 30, 2026 for the three assignments due September 29. GitHub a
 
 ## UI prototypes
 
-Completed artifact: [Prototypes](Prototypes). Six desktop screen images cover Home, Machines/setup, evaluation configuration, experiment monitoring, reports/publication, and Studio/exports. A seventh image explains navigation. Each screen has notes about the information shown, available controls, and recovery/error states. Editable SVG and HTML sources accompany the PNGs. Displayed values are illustrative.
+Completed artifact: [Prototypes](Prototypes). Eleven captures of the actual public React UI cover Home, setup, connected computers, evaluation configuration, model selection, the run summary, live/offline monitoring, reports/sharing, and Studio. A route diagram explains navigation. Each section links to its implementing components. These replaced the initial drawn mockups after review found they did not follow Heval's layout closely enough. Only authentication and Convex responses were simulated; report data comes from the repository's synthetic demo fixture. A capture manifest records routes, source revision, and PNG hashes.
 
 Canvas-ready confirmation:
 
@@ -53,4 +53,4 @@ Native auto-add is enabled for open issues in `MatthewFeroz/heval`, and automati
 
 ## Validation of the assignment artifacts
 
-Prototype PNGs were rendered through the collaborative browser and visually inspected. Source links are pinned to public revision `3567263`. GitHub queries confirmed the four issue assignees/milestones, imported Todo items, public project, and saved board layout/filter. Documentation and prototype work does not constitute a new application deployment or live evaluation test. The sprint issues remain planned work.
+Eleven UI screenshots were captured through the collaborative browser and visually inspected. A separate navigation SVG was checked against the implemented links, rendered to PNG with the checkout's existing Sharp dependency, and visually inspected. Image hashes and local/source links were checked. Source links are pinned to public revision `3567263`. GitHub queries confirmed the four issue assignees/milestones, imported Todo items, public project, and saved board layout/filter. Documentation and prototype work does not constitute a new application deployment or live evaluation test. The sprint issues remain planned work.

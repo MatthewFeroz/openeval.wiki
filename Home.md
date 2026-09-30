@@ -4,7 +4,7 @@ Heval is a web workspace for comparing coding agents on the same programming tas
 
 ## Week 5 assignment artifacts
 
-- [Prototypes](Prototypes): six initial screen designs, a navigation image, controls, and recovery states.
+- [Prototypes](Prototypes): eleven captures of the actual public UI, a route/navigation diagram, controls, and recovery states.
 - [How an evaluation works](How-an-Evaluation-Works): a numbered example, sequence diagram, component responsibilities, and failure behavior.
 - [Sprint 1](Sprint-1): the two-week work plan, issues, completion criteria, and project board.
 - [Week 5 submission notes](Week-5-Submission-Notes): assignment summary and Canvas-ready text.
@@ -23,6 +23,7 @@ Heval is a web workspace for comparing coding agents on the same programming tas
 | 2026-09-23 | Initial architecture baseline | Context/container diagrams and solution/stack/automation pages |
 | 2026-09-30 | The author reports week 4 feedback was to explain how the system works better | Added a concrete run walkthrough and sequence diagram; identified the component responsible for each step; explained reconnects, cancellation, and private/public reports |
 | 2026-09-30 | Public source advanced beyond the original baseline | Checked public revision `3567263`; updated CLI version, live monitoring, configurable run resources, and CI descriptions; removed developer-specific machine details and obsolete product limits |
+| 2026-09-30 | Initial drawn prototypes did not match the application's visual layout | Replaced the mockups with eleven collaborative-preview captures of the public React UI; added source links and documented simulated state and synthetic results |
 
 The feedback above is the author's paraphrase, not a claimed quotation from the instructor. No additional week 4 comments were supplied.
 

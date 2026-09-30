@@ -1,6 +1,6 @@
 # Week 5 submission notes
 
-Prepared September 30, 2026 for the three assignments due September 29. GitHub artifacts are dated honestly; no submission date has been backdated. Canvas submission remains pending because no authenticated course/assignment page has been supplied.
+Prepared September 30, 2026 for the three assignments due September 29. GitHub artifacts are dated honestly; no submission date has been backdated. Canvas submission remains pending. The author supplied the course assignment URL and reported signing in, but the collaborative browser lost its automation connection before submission.
 
 ## UI prototypes
 
@@ -36,6 +36,15 @@ Remaining assignment requirement: enable and verify automatic repository issue i
 Canvas draft to use after automatic import is verified:
 
 > I planned Heval's two-week Sprint 3 for September 30 through October 13. Four GitHub issues have detailed descriptions and completion criteria, are assigned to Matthew Feroz, and belong to the sprint milestone. I imported them into the public Heval project and created a separate Sprint 3 board filtered to that milestone, preserving other views. Automatic repository issue import is enabled. The plan is at https://github.com/MatthewFeroz/heval/wiki/Sprint-3 and the board is at https://github.com/users/MatthewFeroz/projects/2/views/2.
+
+## Canvas location and remaining actions
+
+Course assignment entry supplied by the author: https://sit.instructure.com/courses/188949/assignments/701015. Locate the three week 5 assignments in this course and submit the text above after checking each target title. No Canvas submission has been made by this work.
+
+1. Restore the collaborative browser connection.
+2. Save and enable native auto-add for `MatthewFeroz/heval` with filter `is:issue is:open`, and verify its saved state/import behavior.
+3. Update the pending auto-add status on this page and Sprint 3.
+4. Submit the prototype, architecture, and sprint confirmation messages to their corresponding assignments and verify Canvas receipts.
 
 ## Validation of the assignment artifacts
 

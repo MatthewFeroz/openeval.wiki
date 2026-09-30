@@ -2,7 +2,7 @@
 
 These views follow C4's progression from the system and its users to the applications and data stores inside it. A **C4 container** is a running application or data store; it does not necessarily mean a Docker container. The source uses Mermaid's `C4Context` and `C4Container` syntax so the diagrams can display directly on a GitHub Wiki page.
 
-Scope: the implemented hosted evaluation/reporting path at `0f9315e`. Direct Harbor use and the older Bun fixture runner are omitted from these views. The presentation-export extension is shown separately to keep the evaluation view readable.
+Scope: the implemented hosted evaluation/reporting path at public revision `3567263`. Direct Harbor use and the older Bun fixture runner are omitted from these views. The presentation-export extension is shown separately to keep the evaluation view readable.
 
 ## Diagram key
 
@@ -92,7 +92,7 @@ C4Container
 - **Runtime grouping:** the evaluation-runtime box groups Harbor's process and its disposable Docker task processes at this level. Inside it, the harness changes candidate code and the task verifier grades it. Harbor is an external dependency packaged into the execution path, not a custom Heval benchmark engine.
 - **Supervisor:** task snapshotting, filtered execution environment, deadline enforcement, and local outcome recording belong here. The polling daemon can reconnect to its work. This diagram summarizes local file interactions; it does not depict every file read/write as a separate arrow.
 - **Data upload:** the runtime writes raw artifacts locally. The daemon reads them and uploads normalized, sanitized report data through the backend. Raw traces and provider credentials are not uploaded as report attachments.
-- **Current physical deployment:** a Linux worker container runs on macOS-hosted Docker Desktop, and task containers are siblings on that Docker engine. The operator-facing worker has Docker access; the diagram does not imply every task container receives the Docker socket. A dedicated Linux VM is an alternative deployment of the same logical containers.
+- **Deployment requirements:** the connected execution components require an operator-controlled Linux machine or VM with Docker access. The browser can run on another OS. This logical architecture does not depend on a developer's personal host or virtualization setup.
 
 ### Walk through one run
 
@@ -130,6 +130,10 @@ C4Container
 ```
 
 The export coordinator is part of the same Convex backend in the main view; it persists export inputs/status in the same workspace database, omitted here to reduce repetition. A scheduled action starts the renderer from a pinned snapshot, retrieves the output, writes it to private Blob storage, and stops the Sandbox. The renderer receives no provider credentials and denies outbound networking. Sharing a report does not make its private export-download endpoint public. This path renders presentations; it does not execute Harbor benchmarks.
+
+## Level 3: execution sequence and recovery
+
+[How an evaluation works](How-an-Evaluation-Works) adds the submission-to-publication sequence diagram, a six-trial example, and recovery cases. The sequence identifies execution order; the C4 views above identify responsibilities and dependencies.
 
 ## Modeling references
 

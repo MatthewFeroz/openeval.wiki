@@ -1,31 +1,29 @@
-# Heval — Solution Architecture
+# Heval project wiki
 
-Heval is a web workspace for comparing coding agents on the same programming tasks. It coordinates reproducible evaluations on a connected Linux worker, collects test-based outcomes, and turns those outcomes into reports that can be inspected and shared.
+Heval is a web workspace for comparing coding agents on the same programming tasks. The website coordinates the work; a connected Linux worker runs the evaluation. Heval collects verifier outcomes and turns them into private reports that the owner can choose to publish.
 
-**Architecture review · September 23, 2026 · Initial semester baseline**
+## Week 5 assignment artifacts
 
-This baseline describes source revision `0f9315e`, checked after refreshing `origin/main`. “Implemented” means present in that source; it does not imply that every deployment or published CLI package runs the same revision. Future decisions are labeled explicitly.
+- [Prototypes](Prototypes): six initial screen designs, a navigation image, controls, and recovery states.
+- [How an evaluation works](How-an-Evaluation-Works): a numbered example, sequence diagram, component responsibilities, and failure behavior.
+- [Sprint 3](Sprint-3): the two-week work plan, issues, completion criteria, and project board.
+- [Week 5 submission notes](Week-5-Submission-Notes): assignment summary and Canvas-ready text.
 
 ## Architecture pages
 
-- [Solution Overview](Solution-Overview) — users, workflow, hosting, design decisions, and tradeoffs.
-- [Technology Stack](Technology-Stack) — technologies, versions, responsibilities, and infrastructure.
-- [Architecture Diagrams](Architecture-Diagrams) — Mermaid C4 context and container views with a key and explanatory notes.
-- [Automation](Automation) — existing builds, tests, evaluation execution, deployment scripts, and next steps.
-
-## A short presentation route
-
-1. Start with the problem: comparing agents fairly requires the same tasks, model, environment, and limits.
-2. Show the context diagram: who uses Heval and which outside services it depends on.
-3. Show the container diagram: the cloud coordinates work; a connected Linux machine executes it.
-4. Explain the result path: task verifier → normalized data → private report → optional published revision.
-5. Close with the main tradeoff: managed web services simplify delivery, while worker setup and reproducibility remain explicit responsibilities.
+- [Solution overview](Solution-Overview): purpose, users, hosting, data boundaries, and decisions.
+- [Technology stack](Technology-Stack): technologies and their responsibilities.
+- [Architecture diagrams](Architecture-Diagrams): context, containers, and execution sequence.
+- [Automation](Automation): existing CI, release checks, and evaluation automation.
 
 ## Review and revision record
 
-| Date | Decision or feedback | Follow-up |
+| Date | Feedback or finding | Change and evidence |
 | --- | --- | --- |
-| 2026-09-23 | Initial architecture documented from the current implementation | Present the context/container views and collect instructor feedback |
-| Next review | Instructor feedback pending | Record each comment, decision, affected page, and validation evidence here |
+| 2026-09-23 | Initial architecture baseline | Context/container diagrams and solution/stack/automation pages |
+| 2026-09-30 | The author reports week 4 feedback was to explain how the system works better | Added a concrete run walkthrough and sequence diagram; identified the component responsible for each step; explained reconnects, cancellation, and private/public reports |
+| 2026-09-30 | Public source advanced beyond the original baseline | Checked public revision `3567263`; updated CLI version, live monitoring, configurable run resources, and CI descriptions; removed developer-specific machine details and obsolete product limits |
 
-The immediate review questions are whether the worker/cloud split is clear, whether the semester scope is manageable, and which reliability improvement should take priority. No instructor feedback has been received or incorporated into this baseline yet.
+The feedback above is the author's paraphrase, not a claimed quotation from the instructor. No additional week 4 comments were supplied.
+
+Source documentation describes implementation at the linked revision. It does not prove that every deployment or installed worker runs that revision. Prototype values are illustrative, not benchmark results.

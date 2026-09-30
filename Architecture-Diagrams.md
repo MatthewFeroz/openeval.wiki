@@ -75,7 +75,8 @@ C4Container
   Rel(daemon, supervisor, "Starts and recovers jobs", "Local process / state files")
   Rel(supervisor, execution, "Executes approved task profile", "Local process / Docker API")
   Rel(execution, files, "Writes raw trial artifacts", "Filesystem")
-  Rel(daemon, files, "Reads profiles and normalizes results", "Filesystem")
+  Rel(daemon, files, "Reads profiles and saved outcomes", "Filesystem")
+  Rel(supervisor, files, "Normalizes results; saves outcome", "Filesystem")
   Rel(execution, gateway, "Harness requests inference", "HTTPS")
   UpdateRelStyle(web, api, $offsetX="-75", $offsetY="-45")
   UpdateRelStyle(api, db, $offsetX="-60", $offsetY="-45")
@@ -91,7 +92,7 @@ C4Container
 - **Worker boundary:** daemon, supervisor, runtime, and worker files are co-located on a trusted Linux worker. They are drawn within Heval's logical system boundary, which spans cloud and worker deployments. The daemon initiates the cloud connection; the cloud does not open an inbound connection to the worker.
 - **Runtime grouping:** the evaluation-runtime box groups Harbor's process and its disposable Docker task processes at this level. Inside it, the harness changes candidate code and the task verifier grades it. Harbor is an external dependency packaged into the execution path, not a custom Heval benchmark engine.
 - **Supervisor:** task snapshotting, filtered execution environment, deadline enforcement, and local outcome recording belong here. The polling daemon can reconnect to its work. This diagram summarizes local file interactions; it does not depict every file read/write as a separate arrow.
-- **Data upload:** the runtime writes raw artifacts locally. The daemon reads them and uploads normalized, sanitized report data through the backend. Raw traces and provider credentials are not uploaded as report attachments.
+- **Data upload:** the runtime writes raw artifacts locally. The supervisor normalizes and validates report data from those artifacts, then saves the outcome locally. The daemon uploads that saved sanitized report through the backend. Raw traces and provider credentials are not uploaded as report attachments.
 - **Deployment requirements:** the connected execution components require an operator-controlled Linux machine or VM with Docker access. The browser can run on another OS. This logical architecture does not depend on a developer's personal host or virtualization setup.
 
 ### Walk through one run
@@ -100,7 +101,7 @@ C4Container
 2. The backend saves the experiment and child-run state transactionally.
 3. The daemon polls, claims a run, and launches the independent supervisor.
 4. The supervisor invokes Harbor; the harness uses the model provider and the verifier grades the candidate.
-5. The daemon reads the outcome, normalizes it, and uploads it to the backend.
+5. The supervisor normalizes the report and saves its outcome; the daemon reads that outcome and uploads the sanitized report to the backend.
 6. The web workspace observes the saved results and opens the combined report. Publishing a revision is a separate user action.
 
 ## Level 2 — Supporting container view: hosted presentation exports

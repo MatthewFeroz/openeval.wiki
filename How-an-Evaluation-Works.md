@@ -18,7 +18,7 @@ A task includes the problem, environment, and verifier. A trial is one attempt b
 | 4. Claim | A queued child run becomes active | Daemon polls outbound, claims owned work, and starts the detached supervisor; local state supports reconnect recovery |
 | 5. Execute | Monitoring shows task starts and provisional outcomes | Supervisor snapshots tasks and invokes Harbor; Docker supplies environments; harness requests inference; verifier checks candidate code |
 | 6. Observe | Counts and an expandable task activity log update | Supervisor collects bounded allowlisted telemetry; daemon uploads snapshots; Convex validates credentials/claim/sequence; browser subscribes |
-| 7. Save results | A child diagnostic report appears | Supervisor records an outcome and raw artifacts locally; daemon normalizes and sanitizes report rows before uploading |
+| 7. Save results | A child diagnostic report appears | Supervisor normalizes and validates the report from raw local artifacts and saves a durable outcome; daemon uploads that sanitized result |
 | 8. Combine | The experiment report becomes available after all cells are terminal | Convex combines available child trial rows, including partial outcomes when other runs fail, cancel, or interrupt |
 | 9. Present | Report opens Studio, exports, or a public revision | Shared chart recipes consume recorded rows; presentation changes do not execute another trial; owner publication is separate from saving a draft |
 
@@ -52,7 +52,8 @@ sequenceDiagram
         API-->>Web: Reactive progress update
     end
     Harbor-->>Supervisor: Outcome and raw local artifacts
-    Supervisor-->>Daemon: Durable completion state
+    Supervisor->>Supervisor: Normalize and validate report rows
+    Supervisor-->>Daemon: Durable completion state and report
     Daemon->>API: Normalized sanitized child report
     API->>API: Combine available results when all cells terminal
     API-->>Web: Private experiment report

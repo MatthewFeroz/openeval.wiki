@@ -33,6 +33,6 @@ Execution-error retries are configurable and differ from verifier failure. A rec
 
 ## Sprint follow-up
 
-[Sprint 3](Sprint-3) scopes documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Larger infrastructure work and paid benchmark studies are outside this sprint.
+[Sprint 1](Sprint-1) scopes documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Larger infrastructure work and paid benchmark studies are outside this sprint.
 
 [CI workflow](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/hosted-presentation-exports.md).

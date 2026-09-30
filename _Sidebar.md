@@ -7,5 +7,5 @@
 - [Technology stack](Technology-Stack)
 - [Architecture diagrams](Architecture-Diagrams)
 - [Automation](Automation)
-- [Sprint 3](Sprint-3)
+- [Sprint 1](Sprint-1)
 - [Week 5 submission notes](Week-5-Submission-Notes)

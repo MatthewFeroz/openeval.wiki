@@ -48,6 +48,6 @@ Shows chart recipe/group/metric/theme controls, sample sizes, chart preview, pre
 
 Keep the primary evaluation lifecycle on the saved experiment page. Put worker maintenance in Machines and presentation controls in Studio. Use text labels with status colors. Show an explicit reason when launch is unavailable, and distinguish an unknown metric from zero. Avoid displaying raw provider secrets or logs.
 
-These initial images are desktop sketches. Sprint 3 will validate the first-run path and record keyboard/narrow-screen findings; these images do not claim completed accessibility or mobile validation. The editable SVG files are beside each PNG in `assets/prototypes/`. Reproduction uses their HTML wrappers in a browser at the same aspect ratio.
+These initial images are desktop sketches. Sprint 1 will validate the first-run path and record keyboard/narrow-screen findings; these images do not claim completed accessibility or mobile validation. The editable SVG files are beside each PNG in `assets/prototypes/`. Reproduction uses their HTML wrappers in a browser at the same aspect ratio.
 
-See [How an evaluation works](How-an-Evaluation-Works) for system behavior and [Sprint 3](Sprint-3) for the validation work.
+See [How an evaluation works](How-an-Evaluation-Works) for system behavior and [Sprint 1](Sprint-1) for the validation work.

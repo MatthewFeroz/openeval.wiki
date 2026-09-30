@@ -6,7 +6,7 @@ Heval is a web workspace for comparing coding agents on the same programming tas
 
 - [Prototypes](Prototypes): six initial screen designs, a navigation image, controls, and recovery states.
 - [How an evaluation works](How-an-Evaluation-Works): a numbered example, sequence diagram, component responsibilities, and failure behavior.
-- [Sprint 3](Sprint-3): the two-week work plan, issues, completion criteria, and project board.
+- [Sprint 1](Sprint-1): the two-week work plan, issues, completion criteria, and project board.
 - [Week 5 submission notes](Week-5-Submission-Notes): assignment summary and Canvas-ready text.
 
 ## Architecture pages

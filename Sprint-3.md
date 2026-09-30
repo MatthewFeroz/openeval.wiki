@@ -45,6 +45,6 @@ All four milestone issues were imported and their Status is Todo. Move an issue 
 
 ## Automatic issue import
 
-Pending authenticated browser setup. CLI project access allowed issue import and saved view creation, but the exposed GitHub GraphQL schema does not include a mutation to enable the native auto-add workflow.
+Enabled and verified on September 30, 2026. The native Auto-add to project workflow targets `MatthewFeroz/heval` with filter `is:issue is:open`. It is independent of the sprint milestone, so future sprint issues can enter the project while each saved board limits its own sprint.
 
-Configure the project's Workflows → Auto-add to project with repository `MatthewFeroz/heval` and filter `is:issue is:open`, then enable it. Keep the auto-add rule independent of a sprint milestone so future sprint issues enter the same project; the saved board filter controls which sprint is visible. Verify the enabled rule and a newly created issue's arrival before marking this requirement complete.
+Verification removed issue #12's project item, then updated the issue. GitHub automatically re-imported it with a new project item ID and Todo status, without a manual item-add operation. All four sprint issues remain in the project and milestone.

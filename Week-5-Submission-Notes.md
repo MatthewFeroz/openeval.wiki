@@ -22,7 +22,7 @@ Canvas-ready description:
 
 ## Sprint planning
 
-Completed so far: four detailed issues, each assigned to @MatthewFeroz and the Sprint 3 milestone, imported into a public Heval project in Todo. A separate saved Sprint 3 board filters to the milestone. The unrelated project and its views remain unchanged. Dates are September 30 through October 13; commitment is 28 hours plus 4 hours contingency.
+Completed: four detailed issues, each assigned to @MatthewFeroz and the Sprint 3 milestone, imported into a public Heval project in Todo. A separate saved Sprint 3 board filters to the milestone. The unrelated project and its views remain unchanged. Dates are September 30 through October 13; commitment is 28 hours plus 4 hours contingency.
 
 - [Issue #9: first-run workflow](https://github.com/MatthewFeroz/heval/issues/9)
 - [Issue #10: reconnect and cancellation](https://github.com/MatthewFeroz/heval/issues/10)
@@ -31,9 +31,9 @@ Completed so far: four detailed issues, each assigned to @MatthewFeroz and the S
 
 [Sprint plan](Sprint-3) · [Milestone](https://github.com/MatthewFeroz/heval/milestone/1) · [Board](https://github.com/users/MatthewFeroz/projects/2/views/2)
 
-Remaining assignment requirement: enable and verify automatic repository issue import in the project's native Workflows settings after browser sign-in. Do not submit a statement that this is complete until that step passes.
+Automatic repository issue import is enabled with filter `is:issue is:open` for `MatthewFeroz/heval`. Removing issue #12 from the project and updating it verified automatic re-import without manual addition. All four sprint issues remain in Todo.
 
-Canvas draft to use after automatic import is verified:
+Canvas-ready confirmation:
 
 > I planned Heval's two-week Sprint 3 for September 30 through October 13. Four GitHub issues have detailed descriptions and completion criteria, are assigned to Matthew Feroz, and belong to the sprint milestone. I imported them into the public Heval project and created a separate Sprint 3 board filtered to that milestone, preserving other views. Automatic repository issue import is enabled. The plan is at https://github.com/MatthewFeroz/heval/wiki/Sprint-3 and the board is at https://github.com/users/MatthewFeroz/projects/2/views/2.
 
@@ -42,8 +42,8 @@ Canvas draft to use after automatic import is verified:
 Course assignment entry supplied by the author: https://sit.instructure.com/courses/188949/assignments/701015. Locate the three week 5 assignments in this course and submit the text above after checking each target title. No Canvas submission has been made by this work.
 
 1. Restore the collaborative browser connection.
-2. Save and enable native auto-add for `MatthewFeroz/heval` with filter `is:issue is:open`, and verify its saved state/import behavior.
-3. Update the pending auto-add status on this page and Sprint 3.
+2. Native auto-add is enabled and verified.
+3. The auto-add status on this page and Sprint 3 is updated.
 4. Submit the prototype, architecture, and sprint confirmation messages to their corresponding assignments and verify Canvas receipts.
 
 ## Validation of the assignment artifacts

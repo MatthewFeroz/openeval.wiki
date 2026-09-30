@@ -1,6 +1,6 @@
 # Week 5 submission notes
 
-Prepared September 30, 2026 for the three assignments due September 29. GitHub artifacts are dated honestly; no submission date has been backdated. Canvas submission remains pending. The author supplied the course assignment URL and reported signing in, but the collaborative browser lost its automation connection before submission.
+Prepared September 30, 2026 for the three assignments due September 29. GitHub artifacts are dated honestly; no submission date has been backdated. All three Canvas submissions are complete. The browser connection was restored and each submission receipt and saved text was checked. Canvas marks the September 30 submissions late relative to the September 29 deadline.
 
 ## UI prototypes
 
@@ -37,14 +37,19 @@ Canvas-ready confirmation:
 
 > I planned Heval's two-week Sprint 1 for September 30 through October 13. Four GitHub issues have detailed descriptions and completion criteria, are assigned to Matthew Feroz, and belong to the sprint milestone. I imported them into the public Heval project and created a separate Sprint 1 board filtered to that milestone, preserving other views. Automatic repository issue import is enabled. The plan is at https://github.com/MatthewFeroz/heval/wiki/Sprint-1 and the board is at https://github.com/users/MatthewFeroz/projects/2/views/2.
 
-## Canvas location and remaining actions
+## Canvas submission receipts
 
-Course assignment entry supplied by the author: https://sit.instructure.com/courses/188949/assignments/701015. Locate the three week 5 assignments in this course and submit the text above after checking each target title. No Canvas submission has been made by this work.
+Each assignment displays Submitted. Its saved text was opened through Submission Details and verified against the intended message. Times below are exactly as Canvas displayed them.
 
-1. Restore the collaborative browser connection.
-2. Native auto-add is enabled and verified.
-3. The auto-add status on this page and Sprint 1 is updated.
-4. Submit the prototype, architecture, and sprint confirmation messages to their corresponding assignments and verify Canvas receipts.
+| Assignment | Canvas assignment | Receipt |
+| --- | --- | --- |
+| UI prototypes | [701029](https://sit.instructure.com/courses/188949/assignments/701029) | September 30 at 6:16pm, late |
+| Update the architecture | [701030](https://sit.instructure.com/courses/188949/assignments/701030) | September 30 at 6:16pm, late |
+| Sprint planning | [701026](https://sit.instructure.com/courses/188949/assignments/701026) | September 30 at 6:17pm, late |
+
+The supplied assignment 701015 was the already-submitted week 4 architecture assignment. It was left unchanged. The course's October 13 status update is labeled End-of-Sprint-1, so the sprint milestone, issue descriptions, board name/filter, and wiki use Sprint 1. The former Sprint-3 wiki link remains as a pointer to the corrected plan.
+
+Native auto-add is enabled for open issues in `MatthewFeroz/heval`, and automatic re-import of updated issue #12 was verified. No assignment-completion step remains pending.
 
 ## Validation of the assignment artifacts
 

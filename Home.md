@@ -2,6 +2,12 @@
 
 Heval is a web workspace for comparing coding agents on the same programming tasks. The website coordinates the work; a connected Linux worker runs the evaluation. Heval collects verifier outcomes and turns them into private reports that the owner can choose to publish.
 
+## Status reports
+
+Stakeholder status reports are posted once and not edited afterward.
+
+- [October 6, 2026](Status-Report-2026-10-06): Sprint 1 week 1, overall GREEN.
+
 ## Week 5 assignment artifacts
 
 - [Prototypes](Prototypes): eleven captures of the actual public UI, a route/navigation diagram, controls, and recovery states.

@@ -6,7 +6,13 @@ Heval is a web workspace for comparing coding agents on the same programming tas
 
 Stakeholder status reports are posted once and not edited afterward.
 
+- [October 13, 2026](Status-Report-2026-10-13): End of Sprint 1, overall AMBER; prepared October 14.
 - [October 6, 2026](Status-Report-2026-10-06): Sprint 1 week 1, overall GREEN.
+
+## Current sprint
+
+- [Sprint 2](Sprint-2): October 14-27, hosted acceptance and reproducible release.
+- [Recovery validation](Reconnect-Cancellation-Validation): completed Sprint 1 reconnect/cancellation evidence.
 
 ## Week 5 assignment artifacts
 

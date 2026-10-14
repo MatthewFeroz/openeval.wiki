@@ -8,8 +8,11 @@
 - [Architecture diagrams](Architecture-Diagrams)
 - [Automation](Automation)
 - [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Recovery validation](Reconnect-Cancellation-Validation)
 - [Week 5 submission notes](Week-5-Submission-Notes)
 
 **Status reports**
 
+- [October 13, 2026](Status-Report-2026-10-13)
 - [October 6, 2026](Status-Report-2026-10-06)

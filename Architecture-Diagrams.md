@@ -2,7 +2,7 @@
 
 These views follow C4's progression from the system and its users to the applications and data stores inside it. A **C4 container** is a running application or data store; it does not necessarily mean a Docker container. The source uses Mermaid's `C4Context` and `C4Container` syntax so the diagrams can display directly on a GitHub Wiki page.
 
-Scope: the implemented hosted evaluation/reporting path at public revision `3567263`. Direct Harbor use and the older Bun fixture runner are omitted from these views. The presentation-export extension is shown separately to keep the evaluation view readable.
+Scope: the implemented hosted evaluation/reporting path at public revision `6bd47be`. Direct Harbor use and the older Bun fixture runner are omitted from these views. The presentation-export extension is shown separately to keep the evaluation view readable.
 
 ## Diagram key
 
@@ -29,7 +29,7 @@ C4Context
   Person(evaluator, "Evaluator / operator", "Configures comparisons and connects a worker")
   Person(reader, "Report reader", "Reviews an invited or published report")
   System(heval, "Heval", "Coordinates evaluations and explains their results")
-  System_Ext(identity, "WorkOS", "User identity service")
+  System_Ext(identity, "Clerk", "User identity service")
   System_Ext(models, "Model providers via Merge Gateway", "Remote inference for coding agents")
   Rel(evaluator, heval, "Configures runs and analyzes results")
   Rel(reader, heval, "Views authorized reports")
@@ -54,7 +54,7 @@ Vercel, Convex, and Docker are hosting/runtime technologies of the solution, so 
 C4Container
   title Heval - Evaluation and Reporting Containers
   Person(user, "Evaluator / reader", "Uses the web workspace")
-  System_Ext(auth, "WorkOS", "Sign-in and identity tokens")
+  System_Ext(auth, "Clerk", "Sign-in and identity tokens")
   System_Boundary(heval, "Heval") {
     Container(web, "Web workspace", "React / TypeScript; Vercel", "Configure, inspect, edit and share")
     Container(api, "Workspace backend", "Convex functions", "Ownership, queue, reports and sharing")
@@ -87,7 +87,7 @@ C4Container
 
 ### Clarifications and deployment mapping
 
-- **Web workspace:** Vercel serves the frontend assets, which run in the browser. Private operations carry the signed-in identity to Convex; the backend verifies tokens and applies access rules. The WorkOS arrow summarizes the sign-in flow, not a database of user passwords inside Heval.
+- **Web workspace:** Vercel serves the frontend assets, which run in the browser. Private operations carry the signed-in identity to Convex; the backend verifies tokens and applies access rules. The Clerk arrow summarizes the sign-in flow, not a database of user passwords inside Heval.
 - **Backend and data:** functions and database are logical C4 containers on the same managed Convex platform. They are not separate servers Heval operates. The persistent run records act as the work queue; there is no separate Redis or message-broker service in this path.
 - **Worker boundary:** daemon, supervisor, runtime, and worker files are co-located on a trusted Linux worker. They are drawn within Heval's logical system boundary, which spans cloud and worker deployments. The daemon initiates the cloud connection; the cloud does not open an inbound connection to the worker.
 - **Runtime grouping:** the evaluation-runtime box groups Harbor's process and its disposable Docker task processes at this level. Inside it, the harness changes candidate code and the task verifier grades it. Harbor is an external dependency packaged into the execution path, not a custom Heval benchmark engine.
@@ -143,3 +143,7 @@ The export coordinator is part of the same Convex backend in the main view; it p
 - [Mermaid C4 syntax](https://mermaid.js.org/syntax/c4) provides the diagram notation used in these fenced blocks.
 
 The Canvas-specific reference was not supplied; these views use the official C4 and Mermaid documentation. Validate the Wiki's Mermaid rendering after publication because its renderer version is managed by GitHub.
+
+## Current acceptance evidence
+
+[October 21 acceptance review](Acceptance-2026-10-21) links the public Oracle guide, installed-worker upgrade and rollback record, current captures and remaining account checks. The current browser sign-in uses Clerk. Optional legacy WorkOS verification in `convex/auth.config.ts` supports ownership migration when configured; it is not the primary browser sign-in.

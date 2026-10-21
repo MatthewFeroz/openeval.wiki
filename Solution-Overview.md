@@ -15,9 +15,9 @@ An evaluator can also operate the worker. Only the report owner manages public l
 
 ## What runs where
 
-The browser runs a React/TypeScript application built by Vite and hosted on Vercel. WorkOS provides sign-in. Convex verifies identity and stores owned workers, experiments, run claims, normalized reports, report memberships, and presentation revisions. Its durable run records are the queue; this path has no separate Redis broker.
+The browser runs a React/TypeScript application built by Vite and hosted on Vercel. Clerk provides sign-in. Convex verifies identity and stores owned workers, experiments, run claims, normalized reports, report memberships, and presentation revisions. Its durable run records are the queue; this path has no separate Redis broker.
 
-The connected runner requires Linux, Node.js 22+, Python 3.12+, Harbor 0.23.0, and Docker Engine with Compose. The operator pairs it to an account. A Node daemon initiates outbound HTTPS connections to claim work and send status/results. A detached supervisor invokes Harbor and enforces the run deadline. Harbor manages Docker task environments, coding harnesses, and executable verifiers.
+The connected runner requires Linux, Node.js 22+, Python 3.12+, Harbor 0.24.0, and Docker Engine with Compose. The operator pairs it to an account. A Node daemon initiates outbound HTTPS connections to claim work and send status/results. A detached supervisor invokes Harbor and enforces the run deadline. Harbor manages Docker task environments, coding harnesses, and executable verifiers.
 
 Model requests originate from the harness on the worker. Merge Gateway is a supported provider connection and routes inference to the selected model/vendor. The website neither runs Docker nor automatically provisions evaluation machines.
 
@@ -58,4 +58,8 @@ Private presentation exports use a separate Convex job, Chromium in Vercel Sandb
 
 ## Implementation references
 
-[Current evaluation flow](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/current-evaluation-flow.md), [connected runners](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/connected-runners.md), [live monitoring](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/live-monitoring.md), [runner protocol](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/protocol.ts), [experiments](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/convex/experiments.ts), [report permissions](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/convex/reportAccess.ts), and [supervisor](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/packages/cli/src/runner/supervisor.ts).
+[Current evaluation flow](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/current-evaluation-flow.md), [connected runners](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), [live monitoring](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [runner protocol](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/src/runners/protocol.ts), [experiments](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [report permissions](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/reportAccess.ts), and [supervisor](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts).
+
+## Current acceptance evidence
+
+[October 21 acceptance review](Acceptance-2026-10-21) links the public Oracle guide, installed-worker upgrade and rollback record, current captures and remaining account checks.

@@ -10,6 +10,11 @@ Stakeholder status reports are posted once and not edited afterward.
 - [October 13, 2026](Status-Report-2026-10-13): End of Sprint 1, overall AMBER; prepared October 14.
 - [October 6, 2026](Status-Report-2026-10-06): Sprint 1 week 1, overall GREEN.
 
+## Current acceptance
+
+- [October 21 acceptance review](Acceptance-2026-10-21): measured Oracle, upgrade/rollback verification, current UI captures and remaining real-account checks.
+- [Reproducible Oracle example](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/reproducible-evaluation.md) and [release checklist](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md#coordinated-release-evidence-and-rollback).
+
 ## Current sprint
 
 - [Sprint 2](Sprint-2): October 14-27, hosted acceptance and reproducible release.
@@ -17,7 +22,7 @@ Stakeholder status reports are posted once and not edited afterward.
 
 ## Week 5 assignment artifacts
 
-- [Prototypes](Prototypes): eleven captures of the actual public UI, a route/navigation diagram, controls, and recovery states.
+- [Prototypes](Prototypes): current automated public-UI captures, controls, recovery states and the archived September review.
 - [How an evaluation works](How-an-Evaluation-Works): a numbered example, sequence diagram, component responsibilities, and failure behavior.
 - [Sprint 1](Sprint-1): the two-week work plan, issues, completion criteria, and project board.
 - [Week 5 submission notes](Week-5-Submission-Notes): assignment summary and Canvas-ready text.
@@ -33,6 +38,7 @@ Stakeholder status reports are posted once and not edited afterward.
 
 | Date | Feedback or finding | Change and evidence |
 | --- | --- | --- |
+| 2026-10-21 | Released Clerk/Harbor 0.24 workflow and run database | Refreshed current references and automated captures; linked measured Oracle and rechecked upgrade evidence; preserved account acceptance gaps |
 | 2026-09-23 | Initial architecture baseline | Context/container diagrams and solution/stack/automation pages |
 | 2026-09-30 | The author reports week 4 feedback was to explain how the system works better | Added a concrete run walkthrough and sequence diagram; identified the component responsible for each step; explained reconnects, cancellation, and private/public reports |
 | 2026-09-30 | Public source advanced beyond the original baseline | Checked public revision `3567263`; updated CLI version, live monitoring, configurable run resources, and CI descriptions; removed developer-specific machine details and obsolete product limits |

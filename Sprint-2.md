@@ -34,3 +34,7 @@ The original Sprint 1 issues #9, #11 and #12 retain their milestone and history.
 Each completed issue must link a tested revision, appropriate check results, sanitized evidence and remaining limitations. Use Oracle and clearly labeled synthetic reports; no paid model calls are needed. Check actual frontend/backend, package and Harbor versions before making deployment claims. Installed CLI validation uses Node and the exact artifact under review.
 
 Use a dedicated worker and isolated account/data state. Deployment, npm publication, shared-worker changes, a new collaboration system and paid studies are outside this sprint commitment and require separate authorization. A reported failure receives a focused fix; unfinished criteria remain open rather than being marked Done.
+
+## October 21 follow-up
+
+The [acceptance review](Acceptance-2026-10-21) records reproducibility, installed-worker artifact checks and refreshed current references. Fresh-account onboarding and real editor/viewer/removal/download checks remain open in #16/#17 and their Sprint 1 parents. The owner chose to continue without fresh-account acceptance. Historical status reports remain as submitted.

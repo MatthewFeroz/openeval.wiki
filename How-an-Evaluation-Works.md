@@ -1,6 +1,6 @@
 # How an evaluation works
 
-This page addresses the week 4 feedback to explain the system's operation more clearly. It follows the implemented public source at `dd69e2b`, not a private developer deployment.
+This page addresses the week 4 feedback to explain the system's operation more clearly. It follows the implemented public source at `6bd47be`, not a private developer deployment.
 
 ## A concrete example
 
@@ -79,8 +79,12 @@ sequenceDiagram
 
 ## Check the explanation against source
 
-[Submission and combination](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/convex/experiments.ts), [claims and telemetry](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/convex/runners.ts), [supervisor lifecycle](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/packages/cli/src/runner/supervisor.ts), [monitoring contract](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/docs/live-monitoring.md), [connected-runner recovery](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/docs/connected-runners.md), and [report sharing](https://github.com/MatthewFeroz/heval/blob/dd69e2b6506110f0b41772b0cab948c236666a8b/docs/hosted-reports.md).
+[Submission and combination](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [claims and telemetry](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/runners.ts), [supervisor lifecycle](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts), [monitoring contract](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [connected-runner recovery](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), and [report sharing](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-reports.md).
 
 ## Recovery validation
 
 [Reconnect and cancellation validation](Reconnect-Cancellation-Validation) records the verified scenarios, source/CI evidence and limits. Cancellation retains completed verifier outcomes and excludes unfinished trials. Recovery does not silently start another claimed run.
+
+## Current acceptance evidence
+
+[October 21 acceptance review](Acceptance-2026-10-21) links the public Oracle guide, installed-worker upgrade and rollback record, current captures and remaining account checks.

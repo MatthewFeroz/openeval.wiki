@@ -9,7 +9,7 @@ This page distinguishes implemented automation from sprint work. Documentation a
 | Job | Observable checks |
 | --- | --- |
 | CLI on Node 22 | Type check, CLI tests, build/pack, installed-artifact browser smoke; retain the tarball |
-| Connected evaluation end to end | Harbor 0.23.0, Docker, live daemon/supervisor and local Convex; Oracle execution produces child and combined reports without model inference |
+| Connected evaluation end to end | Harbor 0.24.0, Docker, live daemon/supervisor and local Convex; Oracle execution produces child and combined reports without model inference |
 | Verify | Lint, TypeScript/Vite build, server/domain/chart/Convex/export tests, evaluation UI integration, first-smoke onboarding, browser behavior |
 
 `.github/workflows/release-checks.yml` is a separate manual release gate. It checks installed setup on Ubuntu x64 and ARM64; its compatibility job covers Node 24, packaged CLI viewing, deployment build modes, and the older Docker fixture runner. Those jobs are not claimed to run on every pull request.
@@ -35,4 +35,8 @@ Execution-error retries are configurable and differ from verifier failure. A rec
 
 [Sprint 1](Sprint-1) scopes documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Larger infrastructure work and paid benchmark studies are outside this sprint.
 
-[CI workflow](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/docs/hosted-presentation-exports.md).
+[CI workflow](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-presentation-exports.md).
+
+## Current acceptance evidence
+
+[October 21 acceptance review](Acceptance-2026-10-21) links the public Oracle guide, installed-worker upgrade and rollback record, current captures and remaining account checks.

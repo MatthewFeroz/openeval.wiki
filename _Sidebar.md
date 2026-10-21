@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Prototypes](Prototypes)
+- [October 21 acceptance review](Acceptance-2026-10-21)
 - [How an evaluation works](How-an-Evaluation-Works)
 - [Solution overview](Solution-Overview)
 - [Technology stack](Technology-Stack)

@@ -1,0 +1,99 @@
+{
+  "capturedDate": "2026-10-21",
+  "repository": "MatthewFeroz/heval",
+  "sourceRevision": "6bd47be82952b2509a83766b04cd394ddc8fc46d",
+  "captureTool": "Repository Playwright Chromium after two T3 preview snapshot timeouts",
+  "ui": "Actual public React components and neutral Studio; no UI implementation changes",
+  "method": "Live anonymous production captures; first-smoke/evaluation/hosted-export UI scripts with simulated auth and Convex. Temporary capture hooks wait for rendered SVG and keep the fixed header above long forms.",
+  "testPatch": "Hosted-export smoke checks accessible chart content instead of model-logo markup; no application code changed.",
+  "images": [
+    {
+      "file": "01-home.png",
+      "route": "/",
+      "state": "live production, anonymous; approved published run snapshot",
+      "width": 1360,
+      "height": 1000,
+      "sha256": "71c1d5b8caebff26fc75ab9eb77b60401cb368217f295832024c454d20bdd873"
+    },
+    {
+      "file": "02-cost-time.png",
+      "route": "/#runs",
+      "state": "live production, anonymous; approved published run snapshot",
+      "width": 1176,
+      "height": 513,
+      "sha256": "44c2386ebb1648a9a7976a2ffb2822a4a66ae32d747664c6892dab0a9aa588b1"
+    },
+    {
+      "file": "03-login.png",
+      "route": "/login",
+      "state": "live production Clerk form, no account submitted",
+      "width": 1360,
+      "height": 1000,
+      "sha256": "b68dc2374e798cfa386f48c6c251331f9468f55dd313cc96f6b7309624105be9"
+    },
+    {
+      "file": "04-install.png",
+      "route": "/machines",
+      "state": "simulated authentication and Convex account",
+      "width": 760,
+      "height": 386,
+      "sha256": "f95e64f7fec37d4d18a53f08dcd35f585a2e618067e5416f9a226213e2490497"
+    },
+    {
+      "file": "05-worker-check.png",
+      "route": "/machines?setup=1&worker=m1",
+      "state": "simulated worker and account, no model call",
+      "width": 760,
+      "height": 664,
+      "sha256": "fac0e2a8a470f5d2f8e4395d71756a6dc45a04e3279e0792f5a3ca4cb6cd4eae"
+    },
+    {
+      "file": "06-saved-report.png",
+      "route": "/reports?id=r-check",
+      "state": "synthetic Oracle row, simulated owner and persistence",
+      "width": 358,
+      "height": 1851,
+      "sha256": "5dfc35a660aad7b26295917d16b84a08ee982f2a3c9989cc91249a8fe08cd698"
+    },
+    {
+      "file": "07-offline.png",
+      "route": "/evaluations",
+      "state": "simulated offline worker",
+      "width": 1168,
+      "height": 3070,
+      "sha256": "c61ca41a6d389c8508808764d6fa0ebc244084c0e945db2830a56f37f63d7449"
+    },
+    {
+      "file": "08-incompatible.png",
+      "route": "/evaluations",
+      "state": "simulated incompatible selection",
+      "width": 1168,
+      "height": 2326,
+      "sha256": "dfea81aa804f3b0e212dad1be868e3630091c2b5e04e85248d2e7402af7726fb"
+    },
+    {
+      "file": "09-studio.png",
+      "route": "/studio?report=test-report",
+      "state": "synthetic 120-trial example; simulated owner, queue and download transport",
+      "width": 1440,
+      "height": 1641,
+      "sha256": "64c6832f764178e0996908c70bad0d8f268b8aebb1d226978c0f41cedc1e97ea"
+    },
+    {
+      "file": "10-unavailable-link.png",
+      "route": "/share",
+      "state": "live anonymous request without a token; not a revocation test",
+      "width": 1360,
+      "height": 1000,
+      "sha256": "d5c89b3d4b00a234118f3a697972c85ec585e58833cde25c693610505120d9b9"
+    },
+    {
+      "file": "11-mobile-install.png",
+      "route": "/machines",
+      "state": "390 CSS-pixel simulated fresh workspace",
+      "width": 358,
+      "height": 486,
+      "sha256": "c891c3a0060333b881f4f1f20fc27cf50ba644a9f6efcee7863752b53764909d"
+    }
+  ]
+}

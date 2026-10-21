@@ -1,87 +1,61 @@
 # Prototypes
 
-UI review for the week 5 assignment, captured September 30, 2026. These images render the actual public Heval application at [revision `3567263`](https://github.com/MatthewFeroz/heval/tree/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38). They replace the earlier drawn mockups, which did not follow the implemented layout closely enough.
+Current UI reference, captured October 21, 2026 against public [source `6bd47be`](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/package.json). The [September 30 review](Prototypes-2026-09-30) and its original images remain archived. These current captures replace it as the reference for setup, reports and recovery.
 
-The React components, CSS, fonts, icons, and chart renderer are unchanged. A temporary local adapter supplies a signed-in example account, simulated worker/run state, and the repository's [synthetic demo results](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/results/harbor/demo-evaluation.json). These are local UI captures, not evidence of a deployed account or a new evaluation. The report's 120 invented trials are a separate example from the three-trial setup configuration.
+## What these images establish
 
-## Navigation between screens
+The homepage, chart, Clerk form and unavailable-link screen were captured from production without signing in. Setup, evaluation and Studio captures use the real public components with simulated authentication and Convex responses. The report is synthetic. Those images establish layout and controls, not real account acceptance or a worker result.
 
-![Heval navigation using the implemented routes](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/07-navigation.png)
+The separately [measured Oracle result](Acceptance-2026-10-21) came from Harbor/Docker on isolated Linux state. Fresh Clerk signup and real editor/viewer/removal/download acceptance remain open. No model call ran for this review.
 
-Home opens Evaluations directly. A new user first connects a worker through Runner setup. Starting an experiment opens its saved monitoring page. Completed results can be inspected there and opened as a report. The report opens Studio, which returns through View report. The sidebar reopens Evaluations, Runner setup, and the report library. Creating a share link exposes a published report at `/share#token`. The diagram's [editable SVG](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/07-navigation.svg) documents these links; it is not an application screenshot.
+## Home and run database
 
-## Home
+![Current homepage](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/01-home.png)
 
-![Actual Heval home screen](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/01-home.png)
+![Current cost versus agent-time chart](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/02-cost-time.png)
 
-The landing page explains the coding-agent comparison workflow. Create an evaluation is the main action. Explore the code opens GitHub; Open your report library returns to saved results. The terminal panels below the hero are the application's scripted demonstrations.
+The database contains the approved sanitized 260-trial snapshot from two published studies. Select a study, filter outcomes and models, then select two runs for an A/B comparison. Arrow keys move between chart dots; Enter selects. Cost provenance and missing values remain visible. These small studies do not establish a general model ranking.
 
-Source: [App](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/App.tsx) and [LandingHero](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/landing/LandingHero.tsx).
+## Sign-in and setup
 
-## Runner setup and connected computers
+![Actual Clerk sign-in form](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/03-login.png)
 
-![Actual four-step setup screen](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/02-setup.png)
+![Current installation step, simulated account](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/04-install.png)
 
-Setup follows Machine, Connection, Provider, and First evaluation. The first screen provides a copyable CLI command and a Setup is open button. Later steps connect the Linux worker and its local model provider. The capture preserves the source's notice about requiring a setup-enabled CLI build until the next release.
+![Standalone worker check before model credentials, simulated worker](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/05-worker-check.png)
 
-![Actual connected-computers screen with a simulated Linux worker](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/02-machines.png)
+`/login` uses Clerk. Runner setup has Machine, Connection, Provider and First evaluation steps. The standalone Oracle worker check can run before connecting a model provider. The setup-enabled source CLI and the registry package can both report 0.2.0 while requiring different Harbor versions. Follow the [first-evaluation guide](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/first-evaluation.md) and record the actual artifact, not just its version string.
 
-An established account sees Your computers. Each row shows connection/readiness, the number of evaluation options, an enable switch, a menu, and Model provider. Create evaluation and Add computer are separate actions. Disconnect confirmation explains cancellation and the limits of controlling an offline computer.
+![Installation at 390 CSS pixels, simulated account](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/11-mobile-install.png)
 
-Source: [RunnerApp](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/RunnerApp.tsx), [MachineRow](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/MachineRow.tsx), and [FirstSmokeTest](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/onboarding/FirstSmokeTest.tsx).
+## Saved report and publication
 
-## Evaluation configuration
+![Synthetic saved report and owner-only sharing controls](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/06-saved-report.png)
 
-![Actual worker, benchmark, and harness selection](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/03-configure.png)
+The saved report opens from setup, Evaluations or Report library. Edit chart in Studio changes presentation, not outcomes. The owner creates a public link, explicitly publishes later saved changes and can revoke the link. Editor and viewer invitations do not grant worker controls. Membership removal and link revocation affect different access paths. Previously downloaded copies cannot be recalled.
 
-The form is one scrolling column. It selects a worker, installed benchmark, harnesses, and models. This example selects Codex CLI, Claude Code, and Pi for the one-task Heval connection smoke benchmark. The form distinguishes checking a connection from measuring coding capability.
+![Unavailable link, actual anonymous production request without a token](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/10-unavailable-link.png)
 
-![Actual model picker and provider detail table](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/03-models.png)
+This image verifies incorrect-link guidance only. The [dated hosted check](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/evidence/hosted-clerk-2026-10-20.md) records earlier publication and revocation observations. It does not complete real teammate-role acceptance.
 
-The model list sits beside a detail panel with token rates, context/output limits, capabilities, and provider routes. The example selects DeepSeek V4.1 Flash through particle. Rates are values from the captured catalog, not a current pricing recommendation.
+## Studio and exports
 
-![Actual experiment summary and start control](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/03-summary.png)
+![Neutral Studio, synthetic data and simulated export history](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/09-studio.png)
 
-Advanced settings precede the run summary at the bottom. The summary names the experiment and lists three combinations, one trial per harness, and a ten-minute deadline. Start experiment becomes available after the required selections and name are valid. The actual form explains provider charges and unknown billing data.
+Studio offers Analysis and Presentation. Social images choose a question and White or Black style. Saving and publication are separate. Export history survives reload. The browser check exercises authenticated download transport with simulated completion; the local Node/Chromium renderer separately generated real PNG and ZIP output. This is not a claim that a real Clerk session downloaded an export.
 
-Source: [EvaluationApp](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/EvaluationApp.tsx) and [ModelPicker](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/ModelPicker.tsx).
+## Recovery
 
-## Saved experiment and monitoring
+![Offline guidance with a simulated worker](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/07-offline.png)
 
-![Actual experiment screen with simulated live task activity](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/04-monitor.png)
+![Incompatible-selection guidance with simulated profiles](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/08-incompatible.png)
 
-The saved experiment uses Configure, Run, Inspect, and Publish steps. Each harness/model has an expandable run card. Here one simulated run is active, one completed, and one queued. Task activity and live log expands a trial table and lifecycle events. Prompts, terminal output, and credentials stay on the worker. Cancel unfinished runs is below the cards.
+An offline worker disables Start experiment and links Runner setup. An incompatible selection explains what to change. Missing-profile and unhealthy setup states offer worker-check/provider recovery; the browser scripts exercise those states. Closing the browser does not stop worker execution.
 
-![Actual worker-offline recovery screen](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/04-offline.png)
+## Navigation and capture method
 
-When the heartbeat expires, the same page shows Worker offline and explains that queued work waits while local execution may continue. It retains recorded progress. The UI also has a separate Monitoring delayed state when telemetry is stale but the worker is connected.
+Home opens `/evaluations`, `/machines` handles setup, `/reports` lists saved reports, and `/studio?report=REPORT_ID` edits a saved report. Public readers use `/share#TOKEN`; tokens are omitted from this documentation. See [How an evaluation works](How-an-Evaluation-Works) for execution order.
 
-Source: [EvaluationApp](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/EvaluationApp.tsx) and [LiveRunMonitor](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/runners/LiveRunMonitor.tsx).
+[Capture manifest](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes-2026-10-21/capture-manifest.json) records routes, state, source revision, dimensions and hashes. Playwright Chromium automated the captures after the collaborative preview twice returned `Preview automation snapshot timed out after 15000ms.` Images were visually inspected. Static evidence uses reduced motion; capture-only hooks wait for chart SVG and prevent a fixed header from covering long forms. Source UI and styles were unchanged.
 
-## Report and sharing
-
-![Actual saved report showing the synthetic dataset](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/05-report.png)
-
-The report identifies owner access and the saved draft version. It shows trial/task counts, a model filter, and the chart. Edit chart in Studio opens the editor. The repository's invented six-model dataset supplies every outcome, timing, token count, and cost shown here.
-
-![Actual report chart, private sharing state, and team access controls](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/05-sharing.png)
-
-Below the chart, Inspect trial results expands the evidence. Public link off is the initial sharing state. Create share link publishes the saved draft. The owner can also create an editor/viewer invitation. A published link adds copy/open/revoke controls. No public link or invitation was created for these captures.
-
-Source: [ReportsApp](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/reports/ReportsApp.tsx) and [ProjectReportView](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/reports/ProjectReportView.tsx).
-
-## Studio
-
-![Actual Heval Studio with synthetic data](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/06-studio.png)
-
-Studio has its own full-width workspace. The left panel controls the recipe, grouping, color, faceting, metric, aggregation, sorting, labels, and intervals. The main area shows summary metrics, filters, and the rendered chart. Chart, Table view, Vega-Lite spec, and Raw trials inspect the same data. The top bar offers View report, Save draft, Project, Bundle, SVG, and PNG export. Saving a draft and publishing it are distinct actions.
-
-Source: [Studio](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/studio/Studio.tsx) and [HostedStudio](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/reports/HostedStudio.tsx).
-
-## Capture method and next review
-
-The public checkout ran through Vite with Bun. A temporary adapter derived from [evaluation-ui-smoke.ts](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/scripts/evaluation-ui-smoke.ts) replaced authentication and Convex responses only. T3 Code's collaborative preview captured the PNGs, which were visually inspected before publication. No real worker or model request ran. The [capture manifest](https://raw.githubusercontent.com/wiki/MatthewFeroz/heval/assets/prototypes/capture-manifest.json) records routes, source revision, and image hashes.
-
-The images use the implementation's [workspace layout](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/reports/WorkspaceLayout.tsx) and [tokens](https://github.com/MatthewFeroz/heval/blob/3567263b3f9d36763d9fcb52f6ee84e2dbd06d38/src/tokens.css), including its dark panels, neutral primary buttons, and actual navigation labels. [Sprint 1](Sprint-1) will review the first-run path, keyboard access, and narrow-screen behavior. Those checks are not claimed complete here.
-
-See [How an evaluation works](How-an-Evaluation-Works) for the component responsibilities behind these screens.
+Scripts: [setup](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/first-smoke-ui-smoke.ts), [evaluation](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/evaluation-ui-smoke.ts), [exports](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/hosted-export-ui-smoke.ts). The export script needed a functional assertion fix because neutral themes omit model-logo markup. [Acceptance review](Acceptance-2026-10-21) records the check results and remaining limits.

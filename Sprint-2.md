@@ -38,3 +38,5 @@ Use a dedicated worker and isolated account/data state. Deployment, npm publicat
 ## October 21 follow-up
 
 The [acceptance review](Acceptance-2026-10-21) records reproducibility, installed-worker artifact checks and refreshed current references. Fresh-account onboarding and real editor/viewer/removal/download checks remain open in #16/#17 and their Sprint 1 parents. The owner chose to continue without fresh-account acceptance. Historical status reports remain as submitted.
+
+Public #12/#18/#19/#20 were closed October 21 with linked evidence. #9/#16 and #11/#17 retain their real-account acceptance gates. Project-board field synchronization could not be verified because the available credential lacks project access.

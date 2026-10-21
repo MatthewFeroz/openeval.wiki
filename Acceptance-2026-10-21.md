@@ -45,3 +45,9 @@ Use the existing [coordinated release checklist](https://github.com/MatthewFeroz
 Use [Clerk setup](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/clerk-auth.md), [first evaluation](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/first-evaluation.md), [report access](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-reports.md) and [private hosted exports](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-presentation-exports.md) for the implementation. The legacy Bun fixture deployment guide describes a different execution path.
 
 Earlier delivered status reports remain unchanged. This later review records progress without rewriting their reported AMBER status or claiming the remaining acceptance gates are green.
+
+## Tracker update
+
+Closed October 21 with evidence links: [#12](https://github.com/MatthewFeroz/heval/issues/12), [#18](https://github.com/MatthewFeroz/heval/issues/18), [#19](https://github.com/MatthewFeroz/heval/issues/19) and [#20](https://github.com/MatthewFeroz/heval/issues/20). [#9](https://github.com/MatthewFeroz/heval/issues/9)/[#16](https://github.com/MatthewFeroz/heval/issues/16) and [#11](https://github.com/MatthewFeroz/heval/issues/11)/[#17](https://github.com/MatthewFeroz/heval/issues/17) remain open for the account checks described above. The focused export assertion change is under review in [PR #22](https://github.com/MatthewFeroz/heval/pull/22), not merged into the tested baseline.
+
+The GitHub credential used for closeout lacks `read:project`, so project-board fields could not be inspected or changed. Issue closure is verified; a corresponding board status is not claimed.

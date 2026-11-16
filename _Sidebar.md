@@ -15,6 +15,7 @@
 
 **Status reports**
 
+- [October 27, 2026](Status-Report-2026-10-27)
 - [October 20, 2026](Status-Report-2026-10-20)
 - [October 13, 2026](Status-Report-2026-10-13)
 - [October 6, 2026](Status-Report-2026-10-06)

@@ -8,7 +8,7 @@ Checked against public `main` at `c83e993` on November 16, 2026 (the merge of #2
 | Bun | `bun@1.4.2`, also pinned in the Vercel install and build commands | Dependency installation, build scripts, unit tests, local tooling |
 | Node.js | CLI requires 22+; CI uses Node 22, release checks also run Node 24 | Installed CLI, daemon, detached supervisor, hosted actions |
 | OpenEval CLI | `@mattferoz/openeval` 0.3.1, bins `openeval` and `heval` (alias) | Pairing, setup, provider connection, daemon, local result viewing |
-| Clerk | `@clerk/react` 6.17.5; production instance on `howaiworks.io`, issuer `https://clerk.howaiworks.io` | Sign-in and identity tokens. Email sign-in with verification; Google/GitHub sign-in can be enabled in Clerk |
+| Clerk | `@clerk/react` 6.17.5; production instance on `howaiworks.io`, issuer `https://clerk.howaiworks.io` | Sign-in and identity tokens. The production sign-in page offers GitHub, Google, and email and password (seen signed out on November 16) |
 | Convex | `convex` 1.45.0 | Backend functions, transactions, subscriptions, durable queue state, reports, permissions and report deletion |
 | Vercel | Managed service; production at `openeval.howaiworks.io` | Frontend hosting, legal pages, authenticated export download endpoint. `heval.howaiworks.io` returns a 308 redirect to the new address |
 | Cloudflare | DNS for `howaiworks.io` | `openeval` CNAME to Vercel and Clerk's DNS records |

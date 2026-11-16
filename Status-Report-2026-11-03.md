@@ -18,7 +18,7 @@ All of the week's code work landed on October 28 and CI on main passed. OpenEval
 
 **Feature status:** Report deletion, share cards and MIT licensing are developed, tested and integrated. Hosted sign-in, worker pairing and report sharing are integrated, but real-account acceptance (#16, #17) is still pending. Nothing was published to npm.
 
-**Resource utilization:** Matthew Feroz is the sole developer; Claude Code assisted on these PRs (disclosed in each). No hours log is kept.
+**Resource utilization:** Matthew Feroz is the sole developer. Claude Code assisted on PRs #24–#27, and Codex in T3 Code assisted on PR #22 (disclosed in each PR). No hours log is kept.
 
 **Team activities:** One-person project, no team meetings. A single working session on October 28 produced PRs #24–#26 and #27 and merged #22.
 

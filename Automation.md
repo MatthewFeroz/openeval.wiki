@@ -35,7 +35,7 @@ Execution-error retries are configurable and differ from verifier failure. A rec
 
 [Sprint 1](Sprint-1) scopes documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Larger infrastructure work and paid benchmark studies are outside this sprint.
 
-[CI workflow](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-presentation-exports.md).
+[CI workflow](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-presentation-exports.md).
 
 ## Current acceptance evidence
 

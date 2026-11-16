@@ -12,14 +12,14 @@ The week 5 prototypes and architecture explanation are planning inputs. This spr
 
 | Issue | Work | Owner | Estimate |
 | --- | --- | --- | --- |
-| [#9](https://github.com/MatthewFeroz/heval/issues/9) | Validate the first evaluation workflow and resolve onboarding blockers | @MatthewFeroz | 8 h |
-| [#10](https://github.com/MatthewFeroz/heval/issues/10) | Verify reconnect and cancellation behavior without duplicate evaluation runs | @MatthewFeroz | 8 h |
-| [#11](https://github.com/MatthewFeroz/heval/issues/11) | Validate private reports, published revisions, and revoked-link access | @MatthewFeroz | 6 h |
-| [#12](https://github.com/MatthewFeroz/heval/issues/12) | Document reproducible evaluation evidence and a public release checklist | @MatthewFeroz | 6 h |
+| [#9](https://github.com/MatthewFeroz/openeval/issues/9) | Validate the first evaluation workflow and resolve onboarding blockers | @MatthewFeroz | 8 h |
+| [#10](https://github.com/MatthewFeroz/openeval/issues/10) | Verify reconnect and cancellation behavior without duplicate evaluation runs | @MatthewFeroz | 8 h |
+| [#11](https://github.com/MatthewFeroz/openeval/issues/11) | Validate private reports, published revisions, and revoked-link access | @MatthewFeroz | 6 h |
+| [#12](https://github.com/MatthewFeroz/openeval/issues/12) | Document reproducible evaluation evidence and a public release checklist | @MatthewFeroz | 6 h |
 
 Each issue includes expected work, observable completion criteria, evidence requirements, and scope exclusions. All four are open and begin in Todo. The planned work has not been claimed complete.
 
-[Milestone](https://github.com/MatthewFeroz/heval/milestone/1) · [Sprint 1 board](https://github.com/users/MatthewFeroz/projects/2/views/2) · [Project](https://github.com/users/MatthewFeroz/projects/2)
+[Milestone](https://github.com/MatthewFeroz/openeval/milestone/1) · [Sprint 1 board](https://github.com/users/MatthewFeroz/projects/2/views/2) · [Project](https://github.com/users/MatthewFeroz/projects/2)
 
 ## Capacity and sequence
 

@@ -4,9 +4,9 @@ Sprint 2 (October 14 through October 27), week 1 of 2. Reporting period: October
 
 ## Overall status: AMBER
 
-Development continued, but none of the five [Sprint 2](Sprint-2) issues has completion evidence yet. The plan put fresh-account onboarding ([#16](https://github.com/MatthewFeroz/heval/issues/16)) and report-access acceptance ([#17](https://github.com/MatthewFeroz/heval/issues/17)) in week 1. Both depend on the hosted app running Clerk sign-in. As of October 14, production was still serving the October 2 WorkOS build: the October 8 deployment failed because production lacked its Clerk settings. Clerk's domain and email checks now pass, but the app has not been redeployed.
+Development continued, but none of the five [Sprint 2](Sprint-2) issues has completion evidence yet. The plan put fresh-account onboarding ([#16](https://github.com/MatthewFeroz/openeval/issues/16)) and report-access acceptance ([#17](https://github.com/MatthewFeroz/openeval/issues/17)) in week 1. Both depend on the hosted app running Clerk sign-in. As of October 14, production was still serving the October 2 WorkOS build: the October 8 deployment failed because production lacked its Clerk settings. Clerk's domain and email checks now pass, but the app has not been redeployed.
 
-Work this week went into the pieces those checks need: embedded sign-in, the Oracle example and release checklist, and consolidating private development into one branch. The [release-check workflow](https://github.com/MatthewFeroz/heval/actions/runs/38640367035) passed on public main on October 14. With one week left, the immediate risk is schedule; real-account acceptance and upgrade checks may still uncover implementation defects. Anything without evidence by October 27 carries into Sprint 3 rather than being marked done.
+Work this week went into the pieces those checks need: embedded sign-in, the Oracle example and release checklist, and consolidating private development into one branch. The [release-check workflow](https://github.com/MatthewFeroz/openeval/actions/runs/38640367035) passed on public main on October 14. With one week left, the immediate risk is schedule; real-account acceptance and upgrade checks may still uncover implementation defects. Anything without evidence by October 27 carries into Sprint 3 rather than being marked done.
 
 ## Feature status
 

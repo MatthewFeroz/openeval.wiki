@@ -12,13 +12,13 @@ Detailed requirements and observable completion criteria are in the assigned iss
 
 | Issue | Work | Owner | Estimate |
 | --- | --- | --- | --- |
-| [#16](https://github.com/MatthewFeroz/heval/issues/16) | Validate first-run setup with a fresh Clerk account | @MatthewFeroz | 6 h |
-| [#17](https://github.com/MatthewFeroz/heval/issues/17) | Verify hosted report publication and access removal in real browsers | @MatthewFeroz | 6 h |
-| [#18](https://github.com/MatthewFeroz/heval/issues/18) | Publish a reproducible Oracle example and maintainer release checklist | @MatthewFeroz | 6 h |
-| [#19](https://github.com/MatthewFeroz/heval/issues/19) | Verify source-built worker upgrades against Harbor 0.24 | @MatthewFeroz | 6 h |
-| [#20](https://github.com/MatthewFeroz/heval/issues/20) | Refresh public prototypes and architecture for the released workflow | @MatthewFeroz | 4 h |
+| [#16](https://github.com/MatthewFeroz/openeval/issues/16) | Validate first-run setup with a fresh Clerk account | @MatthewFeroz | 6 h |
+| [#17](https://github.com/MatthewFeroz/openeval/issues/17) | Verify hosted report publication and access removal in real browsers | @MatthewFeroz | 6 h |
+| [#18](https://github.com/MatthewFeroz/openeval/issues/18) | Publish a reproducible Oracle example and maintainer release checklist | @MatthewFeroz | 6 h |
+| [#19](https://github.com/MatthewFeroz/openeval/issues/19) | Verify source-built worker upgrades against Harbor 0.24 | @MatthewFeroz | 6 h |
+| [#20](https://github.com/MatthewFeroz/openeval/issues/20) | Refresh public prototypes and architecture for the released workflow | @MatthewFeroz | 4 h |
 
-[Milestone](https://github.com/MatthewFeroz/heval/milestone/2) · [Issue list](https://github.com/MatthewFeroz/heval/issues?q=is%3Aissue+milestone%3A%22Sprint+2%3A+hosted+acceptance+and+reproducible+release%22) · [Project](https://github.com/users/MatthewFeroz/projects/2)
+[Milestone](https://github.com/MatthewFeroz/openeval/milestone/2) · [Issue list](https://github.com/MatthewFeroz/openeval/issues?q=is%3Aissue+milestone%3A%22Sprint+2%3A+hosted+acceptance+and+reproducible+release%22) · [Project](https://github.com/users/MatthewFeroz/projects/2)
 
 ## Capacity and sequence
 

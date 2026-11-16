@@ -6,7 +6,7 @@ Sprint 1: September 30 through October 13, 2026. Reporting period: October 6 thr
 
 The public release is integrated and CI passes, but Sprint 1 did not finish all acceptance and documentation work. Recovery/cancellation validation is complete. Fresh-account onboarding, the complete hosted report-sharing browser check, and the reproducibility example/release checklist carry into Sprint 2. There is no evidence of a blocking implementation failure; the risk is completing and recording acceptance across the hosted app and installed worker.
 
-Since the last report, public [release #14](https://github.com/MatthewFeroz/heval/pull/14) merged on October 7 with Clerk sign-in, the no-model worker check, recovery fixes and report-access tests. [Release #15](https://github.com/MatthewFeroz/heval/pull/15) added proxy restrictions/accounting, turn/request reporting and Harbor 0.24. Public main is [`dd69e2b`](https://github.com/MatthewFeroz/heval/commit/dd69e2b6506110f0b41772b0cab948c236666a8b). Its [CI passed](https://github.com/MatthewFeroz/heval/actions/runs/37707739988). Source integration and CI do not establish live Clerk acceptance or an npm/worker upgrade.
+Since the last report, public [release #14](https://github.com/MatthewFeroz/openeval/pull/14) merged on October 7 with Clerk sign-in, the no-model worker check, recovery fixes and report-access tests. [Release #15](https://github.com/MatthewFeroz/openeval/pull/15) added proxy restrictions/accounting, turn/request reporting and Harbor 0.24. Public main is [`dd69e2b`](https://github.com/MatthewFeroz/openeval/commit/dd69e2b6506110f0b41772b0cab948c236666a8b). Its [CI passed](https://github.com/MatthewFeroz/openeval/actions/runs/37707739988). Source integration and CI do not establish live Clerk acceptance or an npm/worker upgrade.
 
 ## Feature status
 
@@ -20,7 +20,7 @@ Since the last report, public [release #14](https://github.com/MatthewFeroz/heva
 | Turn/request reporting and evaluation proxy | Yes | Complete | Complete | Local regressions and public CI pass | Public source |
 | Reproducibility example and release checklist | Yes | Partial | Incomplete documentation | Final example/checklist not validated | Incomplete |
 
-At closeout, one of the four committed issues has complete evidence: [#10](https://github.com/MatthewFeroz/heval/issues/10). [#9](https://github.com/MatthewFeroz/heval/issues/9), [#11](https://github.com/MatthewFeroz/heval/issues/11) and [#12](https://github.com/MatthewFeroz/heval/issues/12) remain open. [Recovery validation](Reconnect-Cancellation-Validation) explains #10's checks and limits. Sprint 2 has explicit acceptance tasks for the remaining work; implementation is not counted as completed acceptance.
+At closeout, one of the four committed issues has complete evidence: [#10](https://github.com/MatthewFeroz/openeval/issues/10). [#9](https://github.com/MatthewFeroz/openeval/issues/9), [#11](https://github.com/MatthewFeroz/openeval/issues/11) and [#12](https://github.com/MatthewFeroz/openeval/issues/12) remain open. [Recovery validation](Reconnect-Cancellation-Validation) explains #10's checks and limits. Sprint 2 has explicit acceptance tasks for the remaining work; implementation is not counted as completed acceptance.
 
 ## Resource utilization
 

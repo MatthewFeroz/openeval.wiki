@@ -79,7 +79,7 @@ sequenceDiagram
 
 ## Check the explanation against source
 
-[Submission and combination](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [claims and telemetry](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/runners.ts), [supervisor lifecycle](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts), [monitoring contract](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [connected-runner recovery](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), and [report sharing](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-reports.md).
+[Submission and combination](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [claims and telemetry](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/runners.ts), [supervisor lifecycle](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts), [monitoring contract](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [connected-runner recovery](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), and [report sharing](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-reports.md).
 
 ## Recovery validation
 

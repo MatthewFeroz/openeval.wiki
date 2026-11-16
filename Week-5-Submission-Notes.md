@@ -8,7 +8,7 @@ Completed artifact: [Prototypes](Prototypes). Eleven captures of the actual publ
 
 Canvas-ready confirmation:
 
-> I posted Heval's initial UI screen images and navigation diagram to the public project wiki's Prototypes page: https://github.com/MatthewFeroz/heval/wiki/Prototypes. The designs cover Home, worker setup, evaluation configuration, monitoring, reports, and Studio, with notes explaining controls and recovery states.
+> I posted Heval's initial UI screen images and navigation diagram to the public project wiki's Prototypes page: https://github.com/MatthewFeroz/openeval/wiki/Prototypes. The designs cover Home, worker setup, evaluation configuration, monitoring, reports, and Studio, with notes explaining controls and recovery states.
 
 ## Architecture update
 
@@ -18,24 +18,24 @@ The author reported that week 4 feedback was to explain how the system works bet
 
 Canvas-ready description:
 
-> I updated Heval's architecture wiki to explain how the system works more clearly, addressing the week 4 feedback. I added a concrete evaluation example, a numbered lifecycle identifying each component's responsibility, a sequence diagram, and a recovery table for browser closure, worker disconnects, delayed monitoring, and cancellation. I clarified the browser/Convex/Linux worker/Harbor boundaries, how verifier results become private reports, and how owners publish or revoke report revisions. I also refreshed stack and automation details against the current public source. The walkthrough is at https://github.com/MatthewFeroz/heval/wiki/How-an-Evaluation-Works.
+> I updated Heval's architecture wiki to explain how the system works more clearly, addressing the week 4 feedback. I added a concrete evaluation example, a numbered lifecycle identifying each component's responsibility, a sequence diagram, and a recovery table for browser closure, worker disconnects, delayed monitoring, and cancellation. I clarified the browser/Convex/Linux worker/Harbor boundaries, how verifier results become private reports, and how owners publish or revoke report revisions. I also refreshed stack and automation details against the current public source. The walkthrough is at https://github.com/MatthewFeroz/openeval/wiki/How-an-Evaluation-Works.
 
 ## Sprint planning
 
 Completed: four detailed issues, each assigned to @MatthewFeroz and the Sprint 1 milestone, imported into a public Heval project in Todo. A separate saved Sprint 1 board filters to the milestone. The unrelated project and its views remain unchanged. Dates are September 30 through October 13; commitment is 28 hours plus 4 hours contingency.
 
-- [Issue #9: first-run workflow](https://github.com/MatthewFeroz/heval/issues/9)
-- [Issue #10: reconnect and cancellation](https://github.com/MatthewFeroz/heval/issues/10)
-- [Issue #11: private/public reports](https://github.com/MatthewFeroz/heval/issues/11)
-- [Issue #12: reproducibility and release evidence](https://github.com/MatthewFeroz/heval/issues/12)
+- [Issue #9: first-run workflow](https://github.com/MatthewFeroz/openeval/issues/9)
+- [Issue #10: reconnect and cancellation](https://github.com/MatthewFeroz/openeval/issues/10)
+- [Issue #11: private/public reports](https://github.com/MatthewFeroz/openeval/issues/11)
+- [Issue #12: reproducibility and release evidence](https://github.com/MatthewFeroz/openeval/issues/12)
 
-[Sprint plan](Sprint-1) · [Milestone](https://github.com/MatthewFeroz/heval/milestone/1) · [Board](https://github.com/users/MatthewFeroz/projects/2/views/2)
+[Sprint plan](Sprint-1) · [Milestone](https://github.com/MatthewFeroz/openeval/milestone/1) · [Board](https://github.com/users/MatthewFeroz/projects/2/views/2)
 
 Automatic repository issue import is enabled with filter `is:issue is:open` for `MatthewFeroz/heval`. Removing issue #12 from the project and updating it verified automatic re-import without manual addition. All four sprint issues remain in Todo.
 
 Canvas-ready confirmation:
 
-> I planned Heval's two-week Sprint 1 for September 30 through October 13. Four GitHub issues have detailed descriptions and completion criteria, are assigned to Matthew Feroz, and belong to the sprint milestone. I imported them into the public Heval project and created a separate Sprint 1 board filtered to that milestone, preserving other views. Automatic repository issue import is enabled. The plan is at https://github.com/MatthewFeroz/heval/wiki/Sprint-1 and the board is at https://github.com/users/MatthewFeroz/projects/2/views/2.
+> I planned Heval's two-week Sprint 1 for September 30 through October 13. Four GitHub issues have detailed descriptions and completion criteria, are assigned to Matthew Feroz, and belong to the sprint milestone. I imported them into the public Heval project and created a separate Sprint 1 board filtered to that milestone, preserving other views. Automatic repository issue import is enabled. The plan is at https://github.com/MatthewFeroz/openeval/wiki/Sprint-1 and the board is at https://github.com/users/MatthewFeroz/projects/2/views/2.
 
 ## Canvas submission receipts
 

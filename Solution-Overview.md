@@ -2,7 +2,7 @@
 
 ## Purpose and users
 
-Heval helps developers and researchers compare coding harnesses using controlled programming tasks. A comparison records the harness, model, serving vendor, tasks, attempts, environment, and verifier results. The verifier grades candidate code; an agent saying it finished does not establish success.
+OpenEval helps developers and researchers compare coding harnesses using controlled programming tasks. A comparison records the harness, model, serving vendor, tasks, attempts, environment, and verifier results. The verifier grades candidate code; an agent saying it finished does not establish success.
 
 | User | Main actions | Access |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ Private presentation exports use a separate Convex job, Chromium in Vercel Sandb
 
 ## Implementation references
 
-[Current evaluation flow](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/current-evaluation-flow.md), [connected runners](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), [live monitoring](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [runner protocol](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/src/runners/protocol.ts), [experiments](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [report permissions](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/reportAccess.ts), and [supervisor](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts).
+[Current evaluation flow](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/current-evaluation-flow.md), [connected runners](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/connected-runners.md), [live monitoring](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/live-monitoring.md), [runner protocol](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/src/runners/protocol.ts), [experiments](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/experiments.ts), [report permissions](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/convex/reportAccess.ts), and [supervisor](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/packages/cli/src/runner/supervisor.ts).
 
 ## Current acceptance evidence
 

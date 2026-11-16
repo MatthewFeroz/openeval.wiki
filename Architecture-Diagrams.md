@@ -9,53 +9,53 @@ Scope: the implemented hosted evaluation/reporting path at public revision `6bd4
 | Symbol / convention | Meaning |
 | --- | --- |
 | Person silhouette | A human role, not a software process |
-| Blue system box | Heval, the software system being described |
-| Blue container rectangle | A Heval application or runtime responsibility, with its technology and purpose |
+| Blue system box | OpenEval, the software system being described |
+| Blue container rectangle | A OpenEval application or runtime responsibility, with its technology and purpose |
 | Cylinder | Persistent data store; the label identifies database, filesystem, or blob storage |
-| Gray external-system box | A service outside Heval's ownership |
-| Labeled boundary | Groups applications/data within Heval's scope; it is not a firewall, VM, or deployment replica |
+| Gray external-system box | A service outside OpenEval's ownership |
+| Labeled boundary | Groups applications/data within OpenEval's scope; it is not a firewall, VM, or deployment replica |
 | Directed labeled arrow | Source uses/calls/writes to the destination. The label states the operation and, in container views, the transport. Responses return over that interaction unless separately explained |
 
 Color is supplementary: names, stereotypes, and descriptions also identify each element. Arrows express dependencies/interactions rather than elapsed time; use the numbered walkthrough below for execution order. The key applies to all three views.
 
 ## Level 1 — System context
 
-**Question answered:** Who uses Heval, and what external services does it rely on?
+**Question answered:** Who uses OpenEval, and what external services does it rely on?
 
 ```mermaid
 %%{init: {"c4": {"c4ShapeMargin": 95, "diagramMarginY": 15}}}%%
 C4Context
-  title Heval - System Context
+  title OpenEval - System Context
   Person(evaluator, "Evaluator / operator", "Configures comparisons and connects a worker")
   Person(reader, "Report reader", "Reviews an invited or published report")
-  System(heval, "Heval", "Coordinates evaluations and explains their results")
+  System(openeval, "OpenEval", "Coordinates evaluations and explains their results")
   System_Ext(identity, "Clerk", "User identity service")
   System_Ext(models, "Model providers via Merge Gateway", "Remote inference for coding agents")
-  Rel(evaluator, heval, "Configures runs and analyzes results")
-  Rel(reader, heval, "Views authorized reports")
-  Rel(heval, identity, "Authenticates workspace users")
-  Rel(heval, models, "Requests model inference during trials")
-  UpdateRelStyle(evaluator, heval, $offsetX="-80", $offsetY="0")
-  UpdateRelStyle(reader, heval, $offsetX="30", $offsetY="-35")
-  UpdateRelStyle(heval, identity, $offsetX="-75", $offsetY="-30")
+  Rel(evaluator, openeval, "Configures runs and analyzes results")
+  Rel(reader, openeval, "Views authorized reports")
+  Rel(openeval, identity, "Authenticates workspace users")
+  Rel(openeval, models, "Requests model inference during trials")
+  UpdateRelStyle(evaluator, openeval, $offsetX="-80", $offsetY="0")
+  UpdateRelStyle(reader, openeval, $offsetX="30", $offsetY="-35")
+  UpdateRelStyle(openeval, identity, $offsetX="-75", $offsetY="-30")
   UpdateLayoutConfig($c4ShapeInRow="2", $c4BoundaryInRow="1")
 ```
 
-Heval includes the web workspace and its connected execution software, even though they run on different machines. The evaluator can also be the worker operator; those roles need not be different people. Invited collaborators sign in; an anonymous reader can use an explicitly published share link. Such a link grants no worker control.
+OpenEval includes the web workspace and its connected execution software, even though they run on different machines. The evaluator can also be the worker operator; those roles need not be different people. Invited collaborators sign in; an anonymous reader can use an explicitly published share link. Such a link grants no worker control.
 
 Vercel, Convex, and Docker are hosting/runtime technologies of the solution, so their details appear at container level rather than as additional user-facing systems here. The model-provider box includes the gateway and its downstream serving provider; model and vendor identity are recorded per study.
 
 ## Level 2 — Containers: evaluation and reporting
 
-**Question answered:** Which applications and stores implement Heval, and how do they communicate?
+**Question answered:** Which applications and stores implement OpenEval, and how do they communicate?
 
 ```mermaid
 %%{init: {"c4": {"c4ShapeMargin": 95, "diagramMarginY": 15}}}%%
 C4Container
-  title Heval - Evaluation and Reporting Containers
+  title OpenEval - Evaluation and Reporting Containers
   Person(user, "Evaluator / reader", "Uses the web workspace")
   System_Ext(auth, "Clerk", "Sign-in and identity tokens")
-  System_Boundary(heval, "Heval") {
+  System_Boundary(openeval, "OpenEval") {
     Container(web, "Web workspace", "React / TypeScript; Vercel", "Configure, inspect, edit and share")
     Container(api, "Workspace backend", "Convex functions", "Ownership, queue, reports and sharing")
     ContainerDb(db, "Workspace data", "Convex database", "Machines, claims, reports and revisions")
@@ -87,10 +87,10 @@ C4Container
 
 ### Clarifications and deployment mapping
 
-- **Web workspace:** Vercel serves the frontend assets, which run in the browser. Private operations carry the signed-in identity to Convex; the backend verifies tokens and applies access rules. The Clerk arrow summarizes the sign-in flow, not a database of user passwords inside Heval.
-- **Backend and data:** functions and database are logical C4 containers on the same managed Convex platform. They are not separate servers Heval operates. The persistent run records act as the work queue; there is no separate Redis or message-broker service in this path.
-- **Worker boundary:** daemon, supervisor, runtime, and worker files are co-located on a trusted Linux worker. They are drawn within Heval's logical system boundary, which spans cloud and worker deployments. The daemon initiates the cloud connection; the cloud does not open an inbound connection to the worker.
-- **Runtime grouping:** the evaluation-runtime box groups Harbor's process and its disposable Docker task processes at this level. Inside it, the harness changes candidate code and the task verifier grades it. Harbor is an external dependency packaged into the execution path, not a custom Heval benchmark engine.
+- **Web workspace:** Vercel serves the frontend assets, which run in the browser. Private operations carry the signed-in identity to Convex; the backend verifies tokens and applies access rules. The Clerk arrow summarizes the sign-in flow, not a database of user passwords inside OpenEval.
+- **Backend and data:** functions and database are logical C4 containers on the same managed Convex platform. They are not separate servers OpenEval operates. The persistent run records act as the work queue; there is no separate Redis or message-broker service in this path.
+- **Worker boundary:** daemon, supervisor, runtime, and worker files are co-located on a trusted Linux worker. They are drawn within OpenEval's logical system boundary, which spans cloud and worker deployments. The daemon initiates the cloud connection; the cloud does not open an inbound connection to the worker.
+- **Runtime grouping:** the evaluation-runtime box groups Harbor's process and its disposable Docker task processes at this level. Inside it, the harness changes candidate code and the task verifier grades it. Harbor is an external dependency packaged into the execution path, not a custom OpenEval benchmark engine.
 - **Supervisor:** task snapshotting, filtered execution environment, deadline enforcement, and local outcome recording belong here. The polling daemon can reconnect to its work. This diagram summarizes local file interactions; it does not depict every file read/write as a separate arrow.
 - **Data upload:** the runtime writes raw artifacts locally. The supervisor normalizes and validates report data from those artifacts, then saves the outcome locally. The daemon uploads that saved sanitized report through the backend. Raw traces and provider credentials are not uploaded as report attachments.
 - **Deployment requirements:** the connected execution components require an operator-controlled Linux machine or VM with Docker access. The browser can run on another OS. This logical architecture does not depend on a developer's personal host or virtualization setup.
@@ -111,9 +111,9 @@ C4Container
 ```mermaid
 %%{init: {"c4": {"c4ShapeMargin": 95, "diagramMarginY": 15}}}%%
 C4Container
-  title Heval - Private Presentation Export Containers
+  title OpenEval - Private Presentation Export Containers
   Person(owner, "Authorized report member", "Requests and downloads an export")
-  System_Boundary(exports, "Heval - export path") {
+  System_Boundary(exports, "OpenEval - export path") {
     Container(studio, "Studio", "React / Vercel", "Saves presentation and requests export")
     Container(jobs, "Export coordinator", "Convex functions and Node action", "Claims persisted job and runs renderer")
     Container(renderer, "Renderer", "Chromium / Vercel Sandbox", "Renders PNG or ZIP from saved inputs")

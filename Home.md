@@ -1,11 +1,16 @@
-# Heval project wiki
+# OpenEval project wiki
 
-Heval is a web workspace for comparing coding agents on the same programming tasks. The website coordinates the work; a connected Linux worker runs the evaluation. Heval collects verifier outcomes and turns them into private reports that the owner can choose to publish.
+OpenEval (named Heval until October 27, 2026) is a web workspace for comparing coding agents on the same programming tasks. The website at [openeval.howaiworks.io](https://openeval.howaiworks.io) coordinates the work; a connected Linux worker runs the evaluation. OpenEval collects verifier outcomes and turns them into private reports that the owner can choose to publish.
+
+- Source: [MatthewFeroz/openeval](https://github.com/MatthewFeroz/openeval), MIT License since October 28, 2026.
+- CLI: `@mattferoz/openeval` (`npx @mattferoz/openeval@latest setup --harnesses codex`). Registry version 0.3.1 was published before the license change and still says `UNLICENSED`.
+- Stack: React and Vite on Vercel, Clerk sign-in, Convex backend, Bun 1.4.2, Harbor 0.24.0 on the worker. See [Technology stack](Technology-Stack).
 
 ## Status reports
 
 Stakeholder status reports are posted once and not edited afterward.
 
+- [October 27, 2026](Status-Report-2026-10-27): End of Sprint 2, overall AMBER; prepared November 16.
 - [October 20, 2026](Status-Report-2026-10-20): Sprint 2 week 1, overall AMBER.
 - [October 13, 2026](Status-Report-2026-10-13): End of Sprint 1, overall AMBER; prepared October 14.
 - [October 6, 2026](Status-Report-2026-10-06): Sprint 1 week 1, overall GREEN.
@@ -13,12 +18,16 @@ Stakeholder status reports are posted once and not edited afterward.
 ## Current acceptance
 
 - [October 21 acceptance review](Acceptance-2026-10-21): measured Oracle, upgrade/rollback verification, current UI captures and remaining real-account checks.
-- [Reproducible Oracle example](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/reproducible-evaluation.md) and [release checklist](https://github.com/MatthewFeroz/heval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md#coordinated-release-evidence-and-rollback).
+- [Reproducible Oracle example](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/reproducible-evaluation.md) and [release checklist](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md#coordinated-release-evidence-and-rollback).
 
-## Current sprint
+## Sprints
 
+- [Sprint 3](Sprint-3): October 28 through November 10.
 - [Sprint 2](Sprint-2): October 14-27, hosted acceptance and reproducible release.
+- [Sprint 1](Sprint-1): September 30 through October 13.
 - [Recovery validation](Reconnect-Cancellation-Validation): completed Sprint 1 reconnect/cancellation evidence.
+
+Fresh-account onboarding ([#16](https://github.com/MatthewFeroz/openeval/issues/16)) and real-browser report access ([#17](https://github.com/MatthewFeroz/openeval/issues/17)) are still open.
 
 ## Week 5 assignment artifacts
 
@@ -38,6 +47,7 @@ Stakeholder status reports are posted once and not edited afterward.
 
 | Date | Feedback or finding | Change and evidence |
 | --- | --- | --- |
+| 2026-11-16 | Product renamed to OpenEval (#23, #25), MIT license (#26), legal pages (#28) | Rebranded current pages, moved repository links to `MatthewFeroz/openeval`, refreshed Home and Technology stack against `c83e993`. Dated reports keep their original wording |
 | 2026-10-21 | Released Clerk/Harbor 0.24 workflow and run database | Refreshed current references and automated captures; linked measured Oracle and rechecked upgrade evidence; preserved account acceptance gaps |
 | 2026-09-23 | Initial architecture baseline | Context/container diagrams and solution/stack/automation pages |
 | 2026-09-30 | The author reports week 4 feedback was to explain how the system works better | Added a concrete run walkthrough and sequence diagram; identified the component responsible for each step; explained reconnects, cancellation, and private/public reports |

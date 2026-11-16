@@ -1,4 +1,4 @@
-**Heval project wiki**
+**OpenEval project wiki**
 
 - [Home](Home)
 - [Prototypes](Prototypes)

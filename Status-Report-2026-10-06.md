@@ -10,7 +10,7 @@ Sprint 1 is ahead of plan. The plan scheduled the first-run walkthrough (#9) and
 
 What's left is acceptance and release:
 
-- **Public release.** The validated changes were developed in the private development repository. They were opened for review as public [pull request #14](https://github.com/MatthewFeroz/heval/pull/14) on October 6 and are not yet merged.
+- **Public release.** The validated changes were developed in the private development repository. They were opened for review as public [pull request #14](https://github.com/MatthewFeroz/openeval/pull/14) on October 6 and are not yet merged.
 - **Hosted acceptance.** Someone still has to sign in with a fresh real account on the hosted site and run a no-model worker check. The sign-in provider changed this week (see the decisions section), so the hosted site needs new configuration first.
 
 Neither item currently threatens the October 13 end of the sprint.
@@ -30,7 +30,7 @@ Neither item currently threatens the October 13 end of the sprint.
 | Hosted sign-in (Clerk) | ✅ | ✅ | ✅ | 🟡 sign-in checks pass; live sign-in not yet tested | ⬜ hosted site not yet switched |
 | Reproducibility evidence and public release checklist (#12) | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 
-Sprint issues [#9](https://github.com/MatthewFeroz/heval/issues/9), [#10](https://github.com/MatthewFeroz/heval/issues/10) and [#11](https://github.com/MatthewFeroz/heval/issues/11) stay open until their hosted acceptance criteria pass. [#12](https://github.com/MatthewFeroz/heval/issues/12) is scheduled for week 2.
+Sprint issues [#9](https://github.com/MatthewFeroz/openeval/issues/9), [#10](https://github.com/MatthewFeroz/openeval/issues/10) and [#11](https://github.com/MatthewFeroz/openeval/issues/11) stay open until their hosted acceptance criteria pass. [#12](https://github.com/MatthewFeroz/openeval/issues/12) is scheduled for week 2.
 
 ## Resource utilization
 
@@ -51,7 +51,7 @@ The project has one team member. Development is agent-assisted: Codex (GPT-6.1 S
 
 **Planned October 6 to October 12:**
 
-- Review and merge public release [PR #14](https://github.com/MatthewFeroz/heval/pull/14) after its checks pass.
+- Review and merge public release [PR #14](https://github.com/MatthewFeroz/openeval/pull/14) after its checks pass.
 - Configure Clerk for the hosted site, then run the hosted acceptance checks: sign in with a fresh account, pair a worker, run the no-model worker check, publish and revoke a report link.
 - Close #9 to #11 once their evidence passes.
 - Complete #12: reproducibility evidence and a public release checklist.

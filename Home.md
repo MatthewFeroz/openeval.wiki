@@ -10,6 +10,8 @@ OpenEval (named Heval until October 27, 2026) is a web workspace for comparing c
 
 Stakeholder status reports are posted once and not edited afterward.
 
+- [November 10, 2026](Status-Report-2026-11-10): End of Sprint 3, overall AMBER; prepared November 16.
+- [November 3, 2026](Status-Report-2026-11-03): Sprint 3 week 1, overall AMBER; prepared November 16.
 - [October 27, 2026](Status-Report-2026-10-27): End of Sprint 2, overall AMBER; prepared November 16.
 - [October 20, 2026](Status-Report-2026-10-20): Sprint 2 week 1, overall AMBER.
 - [October 13, 2026](Status-Report-2026-10-13): End of Sprint 1, overall AMBER; prepared October 14.
@@ -22,6 +24,7 @@ Stakeholder status reports are posted once and not edited afterward.
 
 ## Sprints
 
+- [Sprint 4](Sprint-4): November 11 through December 2, ending with the Final Presentation.
 - [Sprint 3](Sprint-3): October 28 through November 10.
 - [Sprint 2](Sprint-2): October 14-27, hosted acceptance and reproducible release.
 - [Sprint 1](Sprint-1): September 30 through October 13.

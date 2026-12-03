@@ -1,6 +1,6 @@
 # Automation
 
-This page distinguishes implemented automation from sprint work. Documentation and prototype publication does not deploy the application or run paid evaluations.
+Checked against public `main` at `9e4bfeb` on December 2, 2026. This page distinguishes implemented automation from sprint work. Documentation and prototype publication does not deploy the application or run paid evaluations.
 
 ## Continuous integration
 
@@ -9,7 +9,7 @@ This page distinguishes implemented automation from sprint work. Documentation a
 | Job | Observable checks |
 | --- | --- |
 | CLI on Node 22 | Type check, CLI tests, build/pack, installed-artifact browser smoke; retain the tarball |
-| Connected evaluation end to end | Harbor 0.24.0, Docker, live daemon/supervisor and local Convex; Oracle execution produces child and combined reports without model inference |
+| Connected evaluation end to end | Harbor 0.27.0, Docker, live daemon/supervisor and local Convex; Oracle execution produces child and combined reports without model inference |
 | Verify | Lint, TypeScript/Vite build, server/domain/chart/Convex/export tests, evaluation UI integration, first-smoke onboarding, browser behavior |
 
 `.github/workflows/release-checks.yml` is a separate manual release gate. It checks installed setup on Ubuntu x64 and ARM64; its compatibility job covers Node 24, packaged CLI viewing, deployment build modes, and the older Docker fixture runner. Those jobs are not claimed to run on every pull request.
@@ -33,10 +33,10 @@ Execution-error retries are configurable and differ from verifier failure. A rec
 
 ## Sprint follow-up
 
-[Sprint 1](Sprint-1) scopes documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Larger infrastructure work and paid benchmark studies are outside this sprint.
+[Sprint 1](Sprint-1) scoped documentation usability validation, reconnect/cancel validation, report-sharing validation, and reproducibility evidence into achievable work with explicit completion criteria. Later plans are on [Sprint 2](Sprint-2), [Sprint 3](Sprint-3) and [Sprint 4](Sprint-4). Larger infrastructure work and paid benchmark studies stayed out of scope.
 
-[CI workflow](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/docs/hosted-presentation-exports.md).
+[CI workflow](https://github.com/MatthewFeroz/openeval/blob/9e4bfeb614f60e94606fc994102bc029492f9e86/.github/workflows/ci.yml), [release checks](https://github.com/MatthewFeroz/openeval/blob/9e4bfeb614f60e94606fc994102bc029492f9e86/.github/workflows/release-checks.yml), [connected smoke](https://github.com/MatthewFeroz/openeval/blob/9e4bfeb614f60e94606fc994102bc029492f9e86/scripts/connected-evaluation-ci.ts), [CLI release guide](https://github.com/MatthewFeroz/openeval/blob/9e4bfeb614f60e94606fc994102bc029492f9e86/docs/publishing-cli.md), and [hosted exports](https://github.com/MatthewFeroz/openeval/blob/9e4bfeb614f60e94606fc994102bc029492f9e86/docs/hosted-presentation-exports.md).
 
 ## Current acceptance evidence
 
-[October 21 acceptance review](Acceptance-2026-10-21) links the public Oracle guide, installed-worker upgrade and rollback record, current captures and remaining account checks.
+The [December 1 status report](Status-Report-2026-12-01) records Sprint 4 close-out. The [October 21 acceptance review](Acceptance-2026-10-21) still links the public Oracle guide, installed-worker upgrade and rollback record, and captures from that date.

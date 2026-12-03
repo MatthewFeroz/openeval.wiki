@@ -47,3 +47,15 @@ Anything without evidence stays open and is reported as such in the final presen
 ## Out of scope
 
 Paid model studies, new collaboration features, and deployment changes beyond what merging to main already does.
+
+## Outcome at sprint end (recorded December 2, 2026)
+
+This section is an addendum. The plan text above is unchanged.
+
+Per the [December 1 status report](Status-Report-2026-12-01) and public evidence checked on December 2:
+
+- PRs [#35](https://github.com/MatthewFeroz/openeval/pull/35) (Harbor 0.27.0), [#36](https://github.com/MatthewFeroz/openeval/pull/36), [#37](https://github.com/MatthewFeroz/openeval/pull/37), [#38](https://github.com/MatthewFeroz/openeval/pull/38) (CLI 0.4.0) and [#39](https://github.com/MatthewFeroz/openeval/pull/39) merged. CI on `main` at `9e4bfeb` is green ([run](https://github.com/MatthewFeroz/openeval/actions/runs/47000931526)).
+- `@mattferoz/openeval` 0.4.0 is on npm with license MIT (optional item 6 / [#34](https://github.com/MatthewFeroz/openeval/issues/34)). `npm view @mattferoz/openeval@0.3.1 license` still reports `UNLICENSED`.
+- The Final Presentation deck was submitted on Canvas on December 2 ([#33](https://github.com/MatthewFeroz/openeval/issues/33)). This addendum does not re-check the Canvas submission.
+- [#16](https://github.com/MatthewFeroz/openeval/issues/16), [#17](https://github.com/MatthewFeroz/openeval/issues/17), [#29](https://github.com/MatthewFeroz/openeval/issues/29), [#30](https://github.com/MatthewFeroz/openeval/issues/30), [#31](https://github.com/MatthewFeroz/openeval/issues/31) and #33 were closed as completed on December 2. The December 1 status report states that #16, #17, #29 and #30 were closed without the evidence those issues required, and does not treat them as accepted. #31 (wiki refresh) was also closed that evening; when checked on December 2, Home and Technology stack still described CLI 0.3.1 / Harbor 0.24.0 and Home omitted the December 1 and November 17 status reports.
+- The Sprint 4 milestone is still open, with no open issues left in it.

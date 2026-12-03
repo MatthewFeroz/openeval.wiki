@@ -3,6 +3,8 @@
 Current UI reference, captured October 21, 2026 against public [source `6bd47be`](https://github.com/MatthewFeroz/openeval/blob/6bd47be82952b2509a83766b04cd394ddc8fc46d/package.json). The [September 30 review](Prototypes-2026-09-30) and its original images remain archived. These current captures replace it as the reference for setup, reports and recovery.
 
 > Note added November 16, 2026: these captures predate the October 27 rename to OpenEval (#23), so the screens still show the Heval name, and the CLI notes describe the 0.2.0 packages of that date. They have not been recaptured.
+>
+> Note added December 2, 2026: these captures also predate Harbor 0.27.0, CLI 0.4.0, and the MCP comparison and tool-preview UI from PRs #35–#39. They have not been recaptured.
 
 ## What these images establish
 
